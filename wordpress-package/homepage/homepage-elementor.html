@@ -1,0 +1,2406 @@
+
+<!-- ====================================================================
+     BLAST LEARNING INDIA — REDESIGNED HOMEPAGE COMPONENT
+     Self-contained Elementor Custom HTML Widget embed
+     Strictly scoped under #blast-homepage
+     ==================================================================== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Newsreader:ital,wght@1,400;1,600&display=swap" rel="stylesheet">
+
+<div id="blast-homepage">
+  <style>
+
+/* ====================================================================
+   BLAST LEARNING INDIA — HOMEPAGE ELEMENTOR EMBED STYLES
+   All rules strictly scoped beneath #blast-homepage
+   Brand Colors: Berry #A8005A, Cerulean #0960A0, Warm Cream #FAF6F1
+   ==================================================================== */
+
+#blast-homepage {
+  --bh-berry: #A8005A;
+  --bh-berry-deep: #5A0030;
+  --bh-berry-hover: #8C004B;
+  --bh-berry-light: #FDF2F7;
+  --bh-cerulean: #0960A0;
+  --bh-cerulean-deep: #063F69;
+  --bh-cerulean-hover: #074E82;
+  --bh-cerulean-light: #F0F7FC;
+  --bh-wild-rose: #CB4C7A;
+  --bh-blue: #3A8EC0;
+  --bh-cream: #FAF6F1;
+  --bh-cream-card: #FFFFFF;
+  --bh-stone: #F0EDE8;
+  --bh-white: #FFFFFF;
+  --bh-dark: #081A3A;
+  --bh-dark-alt: #111827;
+  --bh-text: #1E293B;
+  --bh-slate: #475569;
+  --bh-muted: #64748B;
+  --bh-border: #E2E8F0;
+  --bh-border-light: #F1F5F9;
+  --bh-shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --bh-shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.04), 0 1px 3px rgba(0, 0, 0, 0.02);
+  --bh-shadow-md: 0 6px 18px -2px rgba(9, 96, 160, 0.08), 0 2px 8px -1px rgba(0, 0, 0, 0.03);
+  --bh-shadow-lg: 0 14px 32px -4px rgba(8, 26, 58, 0.09), 0 4px 12px -2px rgba(0, 0, 0, 0.04);
+  --bh-radius-sm: 8px;
+  --bh-radius-md: 12px;
+  --bh-radius-lg: 16px;
+  --bh-radius-xl: 24px;
+  --bh-font-main: 'Montserrat', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --bh-font-editorial: 'Newsreader', Georgia, serif;
+  
+  font-family: var(--bh-font-main);
+  color: var(--bh-text);
+  background-color: var(--bh-white);
+  line-height: 1.6;
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#blast-homepage *,
+#blast-homepage *::before,
+#blast-homepage *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+#blast-homepage img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+#blast-homepage a {
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.2s ease;
+}
+
+#blast-homepage button {
+  font-family: inherit;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+/* Container */
+#blast-homepage .bh-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+@media (max-width: 768px) {
+  #blast-homepage .bh-container {
+    padding: 0 16px;
+  }
+}
+
+/* Typography Helpers */
+#blast-homepage .bh-eyebrow {
+  display: inline-block;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--bh-berry);
+  margin-bottom: 12px;
+}
+
+#blast-homepage .bh-eyebrow-cerulean {
+  color: var(--bh-cerulean);
+}
+
+#blast-homepage .bh-eyebrow-rose {
+  color: var(--bh-wild-rose);
+}
+
+#blast-homepage .bh-eyebrow-blue {
+  color: var(--bh-blue);
+}
+
+#blast-homepage .bh-section-title {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: var(--bh-dark);
+  line-height: 1.22;
+  margin-bottom: 16px;
+  letter-spacing: -0.02em;
+}
+
+@media (max-width: 768px) {
+  #blast-homepage .bh-section-title {
+    font-size: 1.75rem;
+  }
+}
+
+#blast-homepage .bh-section-intro {
+  font-size: 1.0625rem;
+  color: var(--bh-slate);
+  line-height: 1.65;
+  max-width: 760px;
+  margin-bottom: 40px;
+}
+
+#blast-homepage .bh-text-center {
+  text-align: center;
+}
+
+#blast-homepage .bh-text-center .bh-section-intro {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Buttons */
+#blast-homepage .bh-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bh-berry);
+  color: var(--bh-white);
+  font-weight: 600;
+  font-size: 0.9375rem;
+  padding: 14px 28px;
+  border-radius: var(--bh-radius-md);
+  box-shadow: 0 4px 14px rgba(168, 0, 90, 0.25);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  letter-spacing: 0.01em;
+  text-align: center;
+}
+
+#blast-homepage .bh-btn-primary:hover {
+  background-color: var(--bh-berry-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(168, 0, 90, 0.35);
+  color: var(--bh-white);
+}
+
+#blast-homepage .bh-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bh-white);
+  color: var(--bh-cerulean);
+  font-weight: 600;
+  font-size: 0.9375rem;
+  padding: 13px 26px;
+  border-radius: var(--bh-radius-md);
+  border: 1.5px solid var(--bh-cerulean);
+  box-shadow: var(--bh-shadow-xs);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  text-align: center;
+}
+
+#blast-homepage .bh-btn-secondary:hover {
+  background-color: var(--bh-cerulean-light);
+  transform: translateY(-2px);
+  box-shadow: var(--bh-shadow-sm);
+}
+
+#blast-homepage .bh-btn-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  font-size: 0.9375rem;
+  color: var(--bh-cerulean);
+  transition: all 0.2s ease;
+}
+
+#blast-homepage .bh-btn-link:hover {
+  color: var(--bh-berry);
+  gap: 10px;
+}
+
+/* ====================================================================
+   1. HERO SECTION (#bh-hero)
+   ==================================================================== */
+#blast-homepage .bh-hero-section {
+  padding: 56px 0 64px 0;
+  background: linear-gradient(180deg, #FFFFFF 0%, #FAF8F5 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+#blast-homepage .bh-hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 48px;
+  align-items: center;
+}
+
+@media (max-width: 992px) {
+  #blast-homepage .bh-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
+
+#blast-homepage .bh-hero-title {
+  font-size: 2.75rem;
+  font-weight: 800;
+  color: var(--bh-dark);
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+  #blast-homepage .bh-hero-title {
+    font-size: 2rem;
+  }
+}
+
+#blast-homepage .bh-hero-subhead {
+  font-size: 1.125rem;
+  font-weight: 500;
+  color: var(--bh-dark);
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+#blast-homepage .bh-hero-body {
+  font-size: 0.9375rem;
+  color: var(--bh-slate);
+  line-height: 1.65;
+  margin-bottom: 28px;
+}
+
+#blast-homepage .bh-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+#blast-homepage .bh-hero-microcopy {
+  font-size: 0.8125rem;
+  color: var(--bh-muted);
+  line-height: 1.5;
+}
+
+/* App Study Setup Card (Right Column) */
+#blast-homepage .bh-setup-mockup {
+  background: var(--bh-white);
+  border-radius: var(--bh-radius-xl);
+  box-shadow: 0 20px 48px -12px rgba(9, 96, 160, 0.14), 0 4px 16px rgba(0, 0, 0, 0.04);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#blast-homepage .bh-setup-mockup:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 24px 54px -10px rgba(9, 96, 160, 0.18), 0 6px 20px rgba(0, 0, 0, 0.06);
+}
+
+#blast-homepage .bh-setup-header {
+  background: linear-gradient(135deg, #0960A0 0%, #063F69 100%);
+  color: var(--bh-white);
+  padding: 20px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#blast-homepage .bh-setup-header-title {
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+#blast-homepage .bh-setup-header-badge {
+  font-size: 0.6875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  background: rgba(255, 255, 255, 0.18);
+  padding: 4px 10px;
+  border-radius: 20px;
+  backdrop-filter: blur(4px);
+}
+
+#blast-homepage .bh-setup-body {
+  padding: 24px;
+  background: #FCFDFE;
+}
+
+#blast-homepage .bh-setup-prompt {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--bh-dark);
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#blast-homepage .bh-setup-prompt-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--bh-berry);
+  display: inline-block;
+}
+
+#blast-homepage .bh-setup-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#blast-homepage .bh-setup-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 16px;
+  background: var(--bh-white);
+  border: 1px solid var(--bh-border);
+  border-radius: var(--bh-radius-md);
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  cursor: pointer;
+}
+
+#blast-homepage .bh-setup-card:hover {
+  border-color: var(--bh-cerulean);
+  background: var(--bh-cerulean-light);
+  transform: translateX(4px);
+}
+
+#blast-homepage .bh-setup-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: var(--bh-cream);
+  color: var(--bh-cerulean);
+  font-size: 1rem;
+}
+
+#blast-homepage .bh-setup-card:hover .bh-setup-icon {
+  background: var(--bh-cerulean);
+  color: var(--bh-white);
+}
+
+#blast-homepage .bh-setup-card-info {
+  flex: 1;
+  min-width: 0;
+}
+
+#blast-homepage .bh-setup-card-title {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--bh-dark);
+  margin-bottom: 2px;
+}
+
+#blast-homepage .bh-setup-card-desc {
+  font-size: 0.75rem;
+  color: var(--bh-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#blast-homepage .bh-setup-footer {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px dashed var(--bh-border);
+  font-size: 0.75rem;
+  color: var(--bh-berry);
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* ====================================================================
+   2. STATS PROOF BAND (#bh-stats)
+   ==================================================================== */
+#blast-homepage .bh-stats-section {
+  background-color: var(--bh-cream);
+  border-top: 1px solid var(--bh-border);
+  border-bottom: 1px solid var(--bh-border);
+  padding: 36px 0;
+}
+
+#blast-homepage .bh-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  #blast-homepage .bh-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  #blast-homepage .bh-stats-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+
+#blast-homepage .bh-stat-item {
+  position: relative;
+  padding: 0 12px;
+}
+
+#blast-homepage .bh-stat-item:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 15%;
+  height: 70%;
+  width: 1px;
+  background-color: rgba(226, 232, 240, 0.9);
+}
+
+@media (max-width: 900px) {
+  #blast-homepage .bh-stat-item:not(:last-child)::after {
+    display: none;
+  }
+}
+
+#blast-homepage .bh-stat-num {
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: var(--bh-dark);
+  line-height: 1.1;
+  margin-bottom: 6px;
+  letter-spacing: -0.02em;
+}
+
+#blast-homepage .bh-stat-label {
+  font-size: 0.875rem;
+  color: var(--bh-slate);
+  font-weight: 500;
+}
+
+/* ====================================================================
+   3. FOUR WAYS TO START EVERY SESSION (#bh-four-ways)
+   ==================================================================== */
+#blast-homepage .bh-four-ways-section {
+  padding: 80px 0;
+  background-color: var(--bh-white);
+}
+
+#blast-homepage .bh-four-ways-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+@media (max-width: 1024px) {
+  #blast-homepage .bh-four-ways-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  #blast-homepage .bh-four-ways-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+#blast-homepage .bh-four-card {
+  background: var(--bh-white);
+  border: 1px solid var(--bh-border);
+  border-radius: var(--bh-radius-lg);
+  padding: 28px 22px;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+#blast-homepage .bh-four-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: var(--bh-cerulean);
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+#blast-homepage .bh-four-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--bh-cerulean);
+  box-shadow: var(--bh-shadow-md);
+}
+
+#blast-homepage .bh-four-card:hover::before {
+  opacity: 1;
+}
+
+#blast-homepage .bh-four-card-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--bh-radius-md);
+  background-color: var(--bh-cerulean-light);
+  color: var(--bh-cerulean);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  font-size: 1.25rem;
+}
+
+#blast-homepage .bh-four-card-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--bh-dark);
+  line-height: 1.35;
+  margin-bottom: 12px;
+}
+
+#blast-homepage .bh-four-card-body {
+  font-size: 0.875rem;
+  color: var(--bh-slate);
+  line-height: 1.6;
+}
+
+/* ====================================================================
+   4. BRING YOUR MATERIAL IN WHATEVER FORM (#bh-bring-material)
+   ==================================================================== */
+#blast-homepage .bh-bring-material-section {
+  padding: 80px 0;
+  background-color: #FAF8F5;
+  border-top: 1px solid var(--bh-border-light);
+  border-bottom: 1px solid var(--bh-border-light);
+}
+
+#blast-homepage .bh-five-inputs-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+@media (max-width: 1024px) {
+  #blast-homepage .bh-five-inputs-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  #blast-homepage .bh-five-inputs-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  #blast-homepage .bh-five-inputs-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+#blast-homepage .bh-input-card {
+  background: var(--bh-white);
+  border: 1px solid var(--bh-border);
+  border-radius: var(--bh-radius-md);
+  padding: 24px 18px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+#blast-homepage .bh-input-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--bh-berry);
+  box-shadow: var(--bh-shadow-md);
+}
+
+#blast-homepage .bh-input-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background-color: var(--bh-berry-light);
+  color: var(--bh-berry);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+  font-size: 1.35rem;
+  transition: all 0.25s ease;
+}
+
+#blast-homepage .bh-input-card:hover .bh-input-icon {
+  background-color: var(--bh-berry);
+  color: var(--bh-white);
+}
+
+#blast-homepage .bh-input-title {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--bh-dark);
+  line-height: 1.35;
+  margin-bottom: 8px;
+}
+
+#blast-homepage .bh-input-desc {
+  font-size: 0.8125rem;
+  color: var(--bh-slate);
+  line-height: 1.5;
+}
+
+#blast-homepage .bh-bring-tip-banner {
+  background: var(--bh-white);
+  border-left: 4px solid var(--bh-berry);
+  padding: 16px 22px;
+  border-radius: 0 var(--bh-radius-md) var(--bh-radius-md) 0;
+  font-size: 0.875rem;
+  color: var(--bh-dark);
+  font-weight: 600;
+  box-shadow: var(--bh-shadow-xs);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+/* ====================================================================
+   5. NEP 2020 SECTION (#bh-nep-2020)
+   ==================================================================== */
+#blast-homepage .bh-nep-section {
+  padding: 80px 0;
+  background-color: var(--bh-white);
+}
+
+#blast-homepage .bh-nep-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+@media (max-width: 1024px) {
+  #blast-homepage .bh-nep-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  #blast-homepage .bh-nep-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+#blast-homepage .bh-nep-card {
+  background: #FCFDFE;
+  border: 1px solid var(--bh-border);
+  border-radius: var(--bh-radius-lg);
+  padding: 28px 22px;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.25s ease;
+}
+
+#blast-homepage .bh-nep-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--bh-cerulean);
+  box-shadow: var(--bh-shadow-md);
+  background: var(--bh-white);
+}
+
+#blast-homepage .bh-nep-icon-img {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 20px;
+  object-fit: contain;
+}
+
+#blast-homepage .bh-nep-card-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--bh-dark);
+  margin-bottom: 10px;
+  line-height: 1.35;
+}
+
+#blast-homepage .bh-nep-card-desc {
+  font-size: 0.875rem;
+  color: var(--bh-slate);
+  line-height: 1.6;
+}
+
+/* ====================================================================
+   6. FOUR LEARNING PRINCIPLES / THE METHOD (#bh-learning-principles)
+   ==================================================================== */
+#blast-homepage .bh-method-section {
+  padding: 88px 0;
+  background-color: #FAF8F5;
+  border-top: 1px solid var(--bh-border-light);
+}
+
+#blast-homepage .bh-method-list {
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+}
+
+#blast-homepage .bh-method-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+#blast-homepage .bh-method-row:nth-child(even) {
+  direction: rtl;
+}
+
+#blast-homepage .bh-method-row:nth-child(even) > * {
+  direction: ltr;
+}
+
+@media (max-width: 900px) {
+  #blast-homepage .bh-method-row,
+  #blast-homepage .bh-method-row:nth-child(even) {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    direction: ltr;
+  }
+}
+
+#blast-homepage .bh-method-content {
+  display: flex;
+  flex-direction: column;
+}
+
+#blast-homepage .bh-method-tag {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--bh-berry);
+  margin-bottom: 10px;
+}
+
+#blast-homepage .bh-method-heading {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--bh-dark);
+  line-height: 1.25;
+  margin-bottom: 14px;
+}
+
+#blast-homepage .bh-method-subhead {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: var(--bh-cerulean);
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+#blast-homepage .bh-method-body {
+  font-size: 0.9375rem;
+  color: var(--bh-slate);
+  line-height: 1.65;
+}
+
+#blast-homepage .bh-method-img-box {
+  border-radius: var(--bh-radius-xl);
+  overflow: hidden;
+  box-shadow: var(--bh-shadow-lg);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+  background: var(--bh-white);
+  aspect-ratio: 16 / 10;
+}
+
+#blast-homepage .bh-method-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+#blast-homepage .bh-method-row:hover .bh-method-img-box img {
+  transform: scale(1.02);
+}
+
+/* ====================================================================
+   7. SCIENCE OF LEARNING (#bh-science)
+   ==================================================================== */
+#blast-homepage .bh-science-section {
+  padding: 88px 0;
+  background-color: var(--bh-white);
+}
+
+#blast-homepage .bh-science-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 48px;
+  align-items: center;
+  margin-top: 36px;
+}
+
+@media (max-width: 900px) {
+  #blast-homepage .bh-science-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
+
+#blast-homepage .bh-science-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+#blast-homepage .bh-science-card {
+  background: #FCFDFE;
+  border: 1px solid var(--bh-border);
+  border-radius: var(--bh-radius-lg);
+  padding: 26px 24px;
+  transition: all 0.25s ease;
+}
+
+#blast-homepage .bh-science-card:hover {
+  border-color: var(--bh-cerulean);
+  box-shadow: var(--bh-shadow-md);
+  transform: translateY(-2px);
+}
+
+#blast-homepage .bh-science-card-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--bh-dark);
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#blast-homepage .bh-science-card-title::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--bh-cerulean);
+  display: inline-block;
+}
+
+#blast-homepage .bh-science-card-desc {
+  font-size: 0.875rem;
+  color: var(--bh-slate);
+  line-height: 1.65;
+}
+
+#blast-homepage .bh-science-visual {
+  background: #FAF8F5;
+  border: 1px solid var(--bh-border);
+  border-radius: var(--bh-radius-xl);
+  padding: 28px;
+  box-shadow: var(--bh-shadow-sm);
+  text-align: center;
+}
+
+#blast-homepage .bh-science-visual-title {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--bh-cerulean);
+  margin-bottom: 16px;
+}
+
+#blast-homepage .bh-science-visual img {
+  border-radius: var(--bh-radius-md);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+  margin: 0 auto;
+}
+
+#blast-homepage .bh-science-visual-caption {
+  font-size: 0.75rem;
+  color: var(--bh-muted);
+  margin-top: 14px;
+}
+
+/* ====================================================================
+   8. FEATURES SECTION (#bh-features)
+   ==================================================================== */
+#blast-homepage .bh-features-section {
+  padding: 88px 0;
+  background-color: #FAF8F5;
+  border-top: 1px solid var(--bh-border-light);
+}
+
+#blast-homepage .bh-features-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+@media (max-width: 768px) {
+  #blast-homepage .bh-features-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+#blast-homepage .bh-feature-card {
+  background: var(--bh-white);
+  border: 1px solid var(--bh-border);
+  border-radius: var(--bh-radius-xl);
+  padding: 36px 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: var(--bh-shadow-sm);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+#blast-homepage .bh-feature-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--bh-shadow-lg);
+  border-color: rgba(9, 96, 160, 0.3);
+}
+
+#blast-homepage .bh-feature-badge {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 6px 14px;
+  border-radius: 20px;
+  display: inline-block;
+  margin-bottom: 16px;
+  width: fit-content;
+}
+
+#blast-homepage .bh-badge-diagnostic {
+  background-color: var(--bh-berry-light);
+  color: var(--bh-berry);
+}
+
+#blast-homepage .bh-badge-intuitive {
+  background-color: var(--bh-cerulean-light);
+  color: var(--bh-cerulean);
+}
+
+#blast-homepage .bh-badge-accountable {
+  background-color: #EEF7FC;
+  color: var(--bh-blue);
+}
+
+#blast-homepage .bh-badge-resilient {
+  background-color: #FAF0F4;
+  color: var(--bh-wild-rose);
+}
+
+#blast-homepage .bh-feature-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--bh-dark);
+  margin-bottom: 12px;
+  line-height: 1.3;
+}
+
+#blast-homepage .bh-feature-body {
+  font-size: 0.9375rem;
+  color: var(--bh-slate);
+  line-height: 1.65;
+  margin-bottom: 24px;
+  flex: 1;
+}
+
+#blast-homepage .bh-feature-action {
+  margin-top: auto;
+}
+
+/* ====================================================================
+   9. OBSERVED EVIDENCE / TESTIMONIALS (#bh-testimonials)
+   Moved above pricing per non-negotiable instructions
+   ==================================================================== */
+#blast-homepage .bh-testimonials-section {
+  padding: 88px 0;
+  background-color: var(--bh-white);
+  border-top: 1px solid var(--bh-border-light);
+}
+
+#blast-homepage .bh-testimonials-wrap {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+#blast-homepage .bh-verified-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: var(--bh-berry-light);
+  color: var(--bh-berry);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 6px 14px;
+  border-radius: 20px;
+  margin-bottom: 24px;
+}
+
+#blast-homepage .bh-quote-card {
+  background: #FCFDFE;
+  border: 1px solid var(--bh-border);
+  border-radius: var(--bh-radius-xl);
+  padding: 44px 48px;
+  box-shadow: var(--bh-shadow-md);
+  position: relative;
+  min-height: 240px;
+}
+
+@media (max-width: 768px) {
+  #blast-homepage .bh-quote-card {
+    padding: 28px 24px;
+  }
+}
+
+#blast-homepage .bh-quote-text {
+  font-family: var(--bh-font-editorial);
+  font-size: 1.375rem;
+  font-style: italic;
+  color: var(--bh-dark);
+  line-height: 1.6;
+  margin-bottom: 28px;
+}
+
+@media (max-width: 768px) {
+  #blast-homepage .bh-quote-text {
+    font-size: 1.125rem;
+  }
+}
+
+#blast-homepage .bh-quote-author-wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  border-top: 1px solid var(--bh-border-light);
+  padding-top: 18px;
+}
+
+#blast-homepage .bh-author-name {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--bh-dark);
+}
+
+#blast-homepage .bh-author-tag {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--bh-cerulean);
+  background-color: var(--bh-cerulean-light);
+  padding: 4px 10px;
+  border-radius: 12px;
+}
+
+/* Slider Controls */
+#blast-homepage .bh-carousel-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+#blast-homepage .bh-carousel-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1.5px solid var(--bh-border);
+  background: var(--bh-white);
+  color: var(--bh-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+#blast-homepage .bh-carousel-btn:hover {
+  border-color: var(--bh-cerulean);
+  color: var(--bh-cerulean);
+  background: var(--bh-cerulean-light);
+}
+
+#blast-homepage .bh-carousel-dots {
+  display: flex;
+  gap: 8px;
+}
+
+#blast-homepage .bh-carousel-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--bh-border);
+  cursor: pointer;
+  transition: all 0.25s ease;
+  border: none;
+}
+
+#blast-homepage .bh-carousel-dot.active {
+  background: var(--bh-berry);
+  width: 26px;
+  border-radius: 10px;
+}
+
+/* ====================================================================
+   10. PRICING — SINGLE PLAN (#bh-pricing)
+   ==================================================================== */
+#blast-homepage .bh-pricing-section {
+  padding: 88px 0;
+  background-color: #FAF8F5;
+  border-top: 1px solid var(--bh-border-light);
+}
+
+#blast-homepage .bh-pricing-card-wrap {
+  max-width: 580px;
+  margin: 0 auto;
+}
+
+#blast-homepage .bh-pricing-card {
+  background: var(--bh-white);
+  border: 2px solid var(--bh-berry);
+  border-radius: var(--bh-radius-xl);
+  padding: 44px 40px;
+  box-shadow: 0 16px 40px -8px rgba(168, 0, 90, 0.12), 0 4px 16px rgba(0, 0, 0, 0.04);
+  position: relative;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  #blast-homepage .bh-pricing-card {
+    padding: 32px 20px;
+  }
+}
+
+#blast-homepage .bh-inaugural-badge {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--bh-berry);
+  color: var(--bh-white);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 6px 18px;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(168, 0, 90, 0.25);
+}
+
+#blast-homepage .bh-plan-label {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--bh-cerulean);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 8px;
+}
+
+#blast-homepage .bh-plan-title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--bh-dark);
+  line-height: 1.3;
+  margin-bottom: 20px;
+}
+
+#blast-homepage .bh-price-box {
+  margin-bottom: 16px;
+}
+
+#blast-homepage .bh-price-amount {
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--bh-dark);
+  line-height: 1;
+}
+
+#blast-homepage .bh-price-period {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--bh-muted);
+}
+
+#blast-homepage .bh-price-notice {
+  font-size: 0.8125rem;
+  color: var(--bh-slate);
+  margin-bottom: 4px;
+}
+
+#blast-homepage .bh-tax-note {
+  font-size: 0.75rem;
+  color: var(--bh-muted);
+  margin-bottom: 28px;
+}
+
+#blast-homepage .bh-plan-bullets {
+  list-style: none;
+  text-align: left;
+  margin-bottom: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+#blast-homepage .bh-plan-bullet-item {
+  font-size: 0.9375rem;
+  color: var(--bh-text);
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  line-height: 1.5;
+}
+
+#blast-homepage .bh-bullet-check {
+  color: var(--bh-berry);
+  flex-shrink: 0;
+  font-size: 1.1rem;
+  margin-top: 1px;
+}
+
+#blast-homepage .bh-pricing-card .bh-btn-primary {
+  width: 100%;
+  padding: 16px;
+  font-size: 1.0625rem;
+  margin-bottom: 14px;
+}
+
+#blast-homepage .bh-pricing-microcopy {
+  font-size: 0.75rem;
+  color: var(--bh-muted);
+  line-height: 1.5;
+  max-width: 440px;
+  margin: 0 auto;
+}
+
+/* ====================================================================
+   11. FAQ ACCORDION (#bh-faq)
+   ==================================================================== */
+#blast-homepage .bh-faq-section {
+  padding: 88px 0;
+  background-color: var(--bh-white);
+  border-top: 1px solid var(--bh-border-light);
+}
+
+#blast-homepage .bh-faq-accordion {
+  max-width: 820px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+#blast-homepage .bh-faq-item {
+  border: 1px solid var(--bh-border);
+  border-radius: var(--bh-radius-md);
+  background: var(--bh-white);
+  overflow: hidden;
+  transition: all 0.2s ease;
+}
+
+#blast-homepage .bh-faq-item:hover {
+  border-color: var(--bh-cerulean);
+}
+
+#blast-homepage .bh-faq-item.active {
+  border-color: var(--bh-cerulean);
+  box-shadow: var(--bh-shadow-sm);
+}
+
+#blast-homepage .bh-faq-header {
+  width: 100%;
+  text-align: left;
+  padding: 22px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+#blast-homepage .bh-faq-question {
+  font-size: 1.0625rem;
+  font-weight: 700;
+  color: var(--bh-dark);
+  line-height: 1.4;
+  padding-right: 16px;
+}
+
+#blast-homepage .bh-faq-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--bh-cerulean-light);
+  color: var(--bh-cerulean);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+#blast-homepage .bh-faq-item.active .bh-faq-icon {
+  background: var(--bh-cerulean);
+  color: var(--bh-white);
+  transform: rotate(45deg);
+}
+
+#blast-homepage .bh-faq-content {
+  display: none;
+  padding: 0 24px 24px 24px;
+  font-size: 0.9375rem;
+  color: var(--bh-slate);
+  line-height: 1.65;
+}
+
+#blast-homepage .bh-faq-item.active .bh-faq-content {
+  display: block;
+}
+
+/* ====================================================================
+   12. CLOSING CTA (#bh-closing-cta)
+   ==================================================================== */
+#blast-homepage .bh-closing-section {
+  padding: 88px 0;
+  background: linear-gradient(135deg, #081A3A 0%, #063F69 60%, #0960A0 100%);
+  color: var(--bh-white);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+#blast-homepage .bh-closing-section::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle at center, rgba(168, 0, 90, 0.15) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+#blast-homepage .bh-closing-box {
+  position: relative;
+  z-index: 1;
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+#blast-homepage .bh-closing-eyebrow {
+  color: #F8B4D9;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  margin-bottom: 16px;
+  display: inline-block;
+}
+
+#blast-homepage .bh-closing-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--bh-white);
+  line-height: 1.2;
+  margin-bottom: 18px;
+  letter-spacing: -0.02em;
+}
+
+@media (max-width: 768px) {
+  #blast-homepage .bh-closing-title {
+    font-size: 1.85rem;
+  }
+}
+
+#blast-homepage .bh-closing-subhead {
+  font-size: 1.125rem;
+  color: #D7DFEA;
+  line-height: 1.6;
+  margin-bottom: 36px;
+}
+
+#blast-homepage .bh-closing-box .bh-btn-primary {
+  font-size: 1.0625rem;
+  padding: 16px 36px;
+}
+
+/* ====================================================================
+   13. GUIDED WALKTHROUGH MODAL (#bh-guided-modal)
+   ==================================================================== */
+#blast-homepage .bh-modal-overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(8, 26, 58, 0.65);
+  backdrop-filter: blur(4px);
+  z-index: 999999;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+#blast-homepage .bh-modal-overlay.active {
+  display: flex;
+}
+
+#blast-homepage .bh-modal-box {
+  background: var(--bh-white);
+  border-radius: var(--bh-radius-xl);
+  max-width: 520px;
+  width: 100%;
+  padding: 36px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.25);
+  position: relative;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+#blast-homepage .bh-modal-close {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #F1F5F9;
+  color: var(--bh-slate);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  cursor: pointer;
+  border: none;
+}
+
+#blast-homepage .bh-modal-close:hover {
+  background: var(--bh-border);
+  color: var(--bh-dark);
+}
+
+#blast-homepage .bh-modal-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--bh-dark);
+  margin-bottom: 8px;
+}
+
+#blast-homepage .bh-modal-desc {
+  font-size: 0.875rem;
+  color: var(--bh-slate);
+  line-height: 1.55;
+  margin-bottom: 24px;
+}
+
+#blast-homepage .bh-modal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+#blast-homepage .bh-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  text-align: left;
+}
+
+#blast-homepage .bh-form-label {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--bh-dark);
+}
+
+#blast-homepage .bh-form-input,
+#blast-homepage .bh-form-select {
+  padding: 12px 14px;
+  border: 1px solid var(--bh-border);
+  border-radius: var(--bh-radius-sm);
+  font-family: inherit;
+  font-size: 0.9375rem;
+  color: var(--bh-dark);
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+#blast-homepage .bh-form-input:focus,
+#blast-homepage .bh-form-select:focus {
+  border-color: var(--bh-cerulean);
+  box-shadow: 0 0 0 3px rgba(9, 96, 160, 0.1);
+}
+
+#blast-homepage .bh-modal-form .bh-btn-primary {
+  margin-top: 8px;
+  width: 100%;
+}
+
+#blast-homepage .bh-modal-direct {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--bh-border-light);
+  font-size: 0.8125rem;
+  color: var(--bh-muted);
+  text-align: center;
+}
+
+#blast-homepage .bh-modal-direct a {
+  color: var(--bh-cerulean);
+  font-weight: 600;
+}
+
+/* Floating Guided Help Button (Section 12 spec) */
+#blast-homepage .bh-floating-help {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  z-index: 99990;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: var(--bh-dark);
+  color: var(--bh-white);
+  padding: 12px 20px;
+  border-radius: 30px;
+  box-shadow: 0 6px 20px rgba(8, 26, 58, 0.25);
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1.5px solid rgba(255, 255, 255, 0.15);
+  transition: all 0.25s ease;
+}
+
+#blast-homepage .bh-floating-help:hover {
+  background-color: var(--bh-cerulean);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(9, 96, 160, 0.35);
+}
+
+#blast-homepage .bh-floating-help-icon {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 600px) {
+  #blast-homepage .bh-floating-help {
+    bottom: 20px;
+    right: 16px;
+    padding: 10px 16px;
+    font-size: 0.8125rem;
+  }
+}
+
+  </style>
+
+  <!-- 1. HERO SECTION -->
+  <section id="bh-hero" class="bh-hero-section">
+    <div class="bh-container">
+      <div class="bh-hero-grid">
+        <!-- Hero Left Column -->
+        <div class="bh-hero-left">
+          <span class="bh-eyebrow">Personalized Tutoring System</span>
+          <h1 class="bh-hero-title">Add One Chapter, and Blast Builds the Whole Lesson Around It</h1>
+          <p class="bh-hero-subhead">Upload your notes, record today's class or tell Blast what your teacher covered, and your lessons, practice questions and study sessions are planned around the date of your test.</p>
+          <p class="bh-hero-body">Blast Learning is a Personalized Tutoring System for school students and entrance-exam aspirants. It works across subjects, each practice set is adjusted to how you answered the last one, and the questions you miss are brought back in later sessions.</p>
+          <div class="bh-hero-actions">
+            <a href="https://blastlearning.in/math-genius-maker/#Startyourtrial" class="bh-btn-primary">Start My 7-Day Free Trial</a>
+            <button type="button" class="bh-btn-secondary" id="bh-trigger-walkthrough">Get a Guided Walkthrough</button>
+          </div>
+          <p class="bh-hero-microcopy">Inaugural price ₹1,699/month for signups before 15 December 2026. GST extra.</p>
+        </div>
+
+        <!-- Hero Right Column: Study Setup App Mockup -->
+        <div class="bh-hero-right">
+          <div class="bh-setup-mockup">
+            <div class="bh-setup-header">
+              <span class="bh-setup-header-title">Blast Learning · Study Setup</span>
+              <span class="bh-setup-header-badge">Intelligent by Design</span>
+            </div>
+            <div class="bh-setup-body">
+              <div class="bh-setup-prompt">
+                <span class="bh-setup-prompt-dot"></span>
+                <span>What do you want to do today?</span>
+              </div>
+              <div class="bh-setup-list">
+                <div class="bh-setup-card" data-input="note-taker">
+                  <div class="bh-setup-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><line x1="12" y1="19" x2="12" y2="23"></line><line x1="8" y1="23" x2="16" y2="23"></line></svg>
+                  </div>
+                  <div class="bh-setup-card-info">
+                    <div class="bh-setup-card-title">Blast AI Note Taker</div>
+                    <div class="bh-setup-card-desc">Record a lecture, and Blast takes the notes live.</div>
+                  </div>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </div>
+
+                <div class="bh-setup-card" data-input="note-form">
+                  <div class="bh-setup-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                  </div>
+                  <div class="bh-setup-card-info">
+                    <div class="bh-setup-card-title">Blast Note Taking Form</div>
+                    <div class="bh-setup-card-desc">Take notes yourself in a guided form.</div>
+                  </div>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </div>
+
+                <div class="bh-setup-card" data-input="talk">
+                  <div class="bh-setup-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                  </div>
+                  <div class="bh-setup-card-info">
+                    <div class="bh-setup-card-title">Talk to Blast</div>
+                    <div class="bh-setup-card-desc">Describe what was covered in class, and Blast turns it into a session.</div>
+                  </div>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </div>
+
+                <div class="bh-setup-card" data-input="upload">
+                  <div class="bh-setup-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
+                  </div>
+                  <div class="bh-setup-card-info">
+                    <div class="bh-setup-card-title">Upload a File</div>
+                    <div class="bh-setup-card-desc">Audio, video, documents and PowerPoint slides.</div>
+                  </div>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </div>
+
+                <div class="bh-setup-card" data-input="objectives">
+                  <div class="bh-setup-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                  </div>
+                  <div class="bh-setup-card-info">
+                    <div class="bh-setup-card-title">Enter Learning Objectives</div>
+                    <div class="bh-setup-card-desc">Paste them straight from your syllabus.</div>
+                  </div>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </div>
+              </div>
+              <div class="bh-setup-footer">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                <span>Quickest way in: Paste syllabus objectives or upload a file.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. STATS PROOF BAND -->
+  <section id="bh-stats" class="bh-stats-section">
+    <div class="bh-container">
+      <div class="bh-stats-grid">
+        <div class="bh-stat-item">
+          <div class="bh-stat-num">500+</div>
+          <div class="bh-stat-label">Peer-reviewed studies</div>
+        </div>
+        <div class="bh-stat-item">
+          <div class="bh-stat-num">100,000+</div>
+          <div class="bh-stat-label">Students / learners</div>
+        </div>
+        <div class="bh-stat-item">
+          <div class="bh-stat-num">IBM · McGraw-Hill</div>
+          <div class="bh-stat-label">Institutional partners</div>
+        </div>
+        <div class="bh-stat-item">
+          <div class="bh-stat-num">NEP 2020</div>
+          <div class="bh-stat-label">Curriculum alignment</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. FOUR WAYS TO START EVERY SESSION (NEW) -->
+  <section id="bh-four-ways" class="bh-four-ways-section">
+    <div class="bh-container">
+      <div class="bh-text-center">
+        <span class="bh-eyebrow">Intelligent by Design</span>
+        <h2 class="bh-section-title">Four Ways to Start Every Session</h2>
+        <p class="bh-section-intro">The moment you log in, your guide asks what you want to work on, so even a short gap between classes is spent on the right thing.</p>
+      </div>
+
+      <div class="bh-four-ways-grid">
+        <div class="bh-four-card">
+          <div class="bh-four-card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+          </div>
+          <h3 class="bh-four-card-title">Pick Up Where You Left Off</h3>
+          <p class="bh-four-card-body">Reopen your last study session at the exact point you stopped.</p>
+        </div>
+
+        <div class="bh-four-card">
+          <div class="bh-four-card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+          </div>
+          <h3 class="bh-four-card-title">Open Material You Already Created</h3>
+          <p class="bh-four-card-body">Go straight to any study plan you have built and choose what to revise today.</p>
+        </div>
+
+        <div class="bh-four-card">
+          <div class="bh-four-card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+          </div>
+          <h3 class="bh-four-card-title">Start With a Study Tip</h3>
+          <p class="bh-four-card-body">Watch a two-minute tip on how expert learners study before you begin.</p>
+        </div>
+
+        <div class="bh-four-card">
+          <div class="bh-four-card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"></path></svg>
+          </div>
+          <h3 class="bh-four-card-title">Create New Study Material</h3>
+          <p class="bh-four-card-body">Add the material from today's class, and Blast builds a study plan from it around your test date.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. BRING YOUR MATERIAL IN WHATEVER FORM (NEW) -->
+  <section id="bh-bring-material" class="bh-bring-material-section">
+    <div class="bh-container">
+      <div class="bh-text-center">
+        <span class="bh-eyebrow">Intuitive by Design</span>
+        <h2 class="bh-section-title">Bring Your Material in Whatever Form You Have It</h2>
+        <p class="bh-section-intro">Most students arrive with a mix of recordings, half-finished notes and a list of objectives from the teacher, and Blast accepts all of it.</p>
+      </div>
+
+      <div class="bh-five-inputs-grid">
+        <div class="bh-input-card">
+          <div class="bh-input-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><line x1="12" y1="19" x2="12" y2="23"></line><line x1="8" y1="23" x2="16" y2="23"></line></svg>
+          </div>
+          <h3 class="bh-input-title">Blast AI Note Taker</h3>
+          <p class="bh-input-desc">Record a lecture, and Blast takes the notes live.</p>
+        </div>
+
+        <div class="bh-input-card">
+          <div class="bh-input-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+          </div>
+          <h3 class="bh-input-title">Blast Note Taking Form</h3>
+          <p class="bh-input-desc">Take notes yourself in a guided form.</p>
+        </div>
+
+        <div class="bh-input-card">
+          <div class="bh-input-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+          </div>
+          <h3 class="bh-input-title">Talk to Blast</h3>
+          <p class="bh-input-desc">Describe what was covered in class, and Blast turns it into a session.</p>
+        </div>
+
+        <div class="bh-input-card">
+          <div class="bh-input-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
+          </div>
+          <h3 class="bh-input-title">Upload a File</h3>
+          <p class="bh-input-desc">Audio, video, documents and PowerPoint slides.</p>
+        </div>
+
+        <div class="bh-input-card">
+          <div class="bh-input-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          </div>
+          <h3 class="bh-input-title">Enter Learning Objectives</h3>
+          <p class="bh-input-desc">Paste them straight from your syllabus.</p>
+        </div>
+      </div>
+
+      <div class="bh-bring-tip-banner">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--bh-berry)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+        <span>First time on Blast? Pasting your syllabus objectives or uploading a file is the quickest way in.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. NEP 2020 SECTION -->
+  <section id="bh-nep-2020" class="bh-nep-section">
+    <div class="bh-container">
+      <div class="bh-text-center">
+        <span class="bh-eyebrow">NEP 2020</span>
+        <h2 class="bh-section-title">We Were Already Playing by Them</h2>
+        <p class="bh-section-intro">NEP 2020 changed what schools had to teach. Blast Learning was already built around it.</p>
+      </div>
+
+      <div class="bh-nep-grid">
+        <div class="bh-nep-card">
+          <img src="https://blastlearning.in/wp-content/uploads/elementor/thumbs/icon-1-rrnmxo2sm84teovp6xl3u2rqh4m1m3xvc31smco8h4.png" alt="New Age Learning" class="bh-nep-icon-img" loading="lazy">
+          <h3 class="bh-nep-card-title">New Age Learning</h3>
+          <p class="bh-nep-card-desc">New-age learning to embrace 21st-century skills.</p>
+        </div>
+
+        <div class="bh-nep-card">
+          <img src="https://blastlearning.in/wp-content/uploads/elementor/thumbs/icon-2-AI-rrnmxo2sm84teovp6xl3u2rqh4m1m3xvc31smco8h4.png" alt="Holistic Development" class="bh-nep-icon-img" loading="lazy">
+          <h3 class="bh-nep-card-title">Holistic Development</h3>
+          <p class="bh-nep-card-desc">Focus on nutritional and holistic development.</p>
+        </div>
+
+        <div class="bh-nep-card">
+          <img src="https://blastlearning.in/wp-content/uploads/elementor/thumbs/icon-3-rrnmxo2sm84teovp6xl3u2rqh4m1m3xvc31smco8h4.png" alt="Innovative Pedagogy" class="bh-nep-icon-img" loading="lazy">
+          <h3 class="bh-nep-card-title">Innovative Pedagogy</h3>
+          <p class="bh-nep-card-desc">An innovative pedagogy based on research.</p>
+        </div>
+
+        <div class="bh-nep-card">
+          <img src="https://blastlearning.in/wp-content/uploads/elementor/thumbs/icon-4-rrnmxo2sm84teovp6xl3u2rqh4m1m3xvc31smco8h4.png" alt="Experiential Learning" class="bh-nep-icon-img" loading="lazy">
+          <h3 class="bh-nep-card-title">Experiential Learning</h3>
+          <p class="bh-nep-card-desc">Immerse your child in real-world experiences.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. FOUR LEARNING PRINCIPLES / THE METHOD -->
+  <section id="bh-method" class="bh-method-section">
+    <div class="bh-container">
+      <div class="bh-text-center">
+        <span class="bh-eyebrow">The Method</span>
+        <h2 class="bh-section-title">Four ways the learning experience changes</h2>
+        <p class="bh-section-intro">Blast Learning sessions measure how effectively a student applies knowledge across every chapter studied.</p>
+      </div>
+
+      <div class="bh-method-list">
+        <!-- Principle 1 -->
+        <div class="bh-method-row">
+          <div class="bh-method-content">
+            <span class="bh-method-tag">Principle 01</span>
+            <h3 class="bh-method-heading">Competency-Based Learning</h3>
+            <h4 class="bh-method-subhead">Competency over content coverage</h4>
+            <p class="bh-method-body">Blast Learning sessions measure how effectively a student applies knowledge across every chapter studied.</p>
+          </div>
+          <div class="bh-method-img-box">
+            <img src="https://blastlearning.in/wp-content/uploads/2026/08/competency-based-learning-BAtKkKB3.png" alt="Competency-Based Learning" loading="lazy">
+          </div>
+        </div>
+
+        <!-- Principle 2 -->
+        <div class="bh-method-row">
+          <div class="bh-method-content">
+            <span class="bh-method-tag">Principle 02</span>
+            <h3 class="bh-method-heading">Critical Thinking</h3>
+            <h4 class="bh-method-subhead">Reasoning over rote memorization</h4>
+            <p class="bh-method-body">Every session trains retrieval and application, the specific skills that NEP 2020 favors over rote re-reading.</p>
+          </div>
+          <div class="bh-method-img-box">
+            <img src="https://blastlearning.in/wp-content/uploads/2026/08/critical-thinking-D0Yh_gsb.png" alt="Critical Thinking" loading="lazy">
+          </div>
+        </div>
+
+        <!-- Principle 3 -->
+        <div class="bh-method-row">
+          <div class="bh-method-content">
+            <span class="bh-method-tag">Principle 03</span>
+            <h3 class="bh-method-heading">Curriculum Load Reduction</h3>
+            <h4 class="bh-method-subhead">Lower load, deeper understanding</h4>
+            <p class="bh-method-body">The GAP Assessment directs every study session toward genuine gaps, building depth where it matters most.</p>
+          </div>
+          <div class="bh-method-img-box">
+            <img src="https://blastlearning.in/wp-content/uploads/2026/08/curriculum-load-reduction-DUwu_yjo.png" alt="Curriculum Load Reduction" loading="lazy">
+          </div>
+        </div>
+
+        <!-- Principle 4 -->
+        <div class="bh-method-row">
+          <div class="bh-method-content">
+            <span class="bh-method-tag">Principle 04</span>
+            <h3 class="bh-method-heading">Holistic Assessment</h3>
+            <h4 class="bh-method-subhead">Ongoing and holistic assessments</h4>
+            <p class="bh-method-body">The Progress Dashboard measures retention and confidence every week, well ahead of term-end examinations.</p>
+          </div>
+          <div class="bh-method-img-box">
+            <img src="https://blastlearning.in/wp-content/uploads/2026/08/holistic-assessment-D2k3VmtV.png" alt="Holistic Assessment" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. SCIENCE OF LEARNING -->
+  <section id="bh-science" class="bh-science-section">
+    <div class="bh-container">
+      <div class="bh-text-center">
+        <span class="bh-eyebrow">The Science</span>
+        <h2 class="bh-section-title">The science that explains the method</h2>
+        <p class="bh-section-intro">Blast Learning combines cognitive science, retrieval practice, spaced repetition, and continuous assessment to create long-lasting learning outcomes.</p>
+      </div>
+
+      <div class="bh-science-grid">
+        <div class="bh-science-cards">
+          <div class="bh-science-card">
+            <h3 class="bh-science-card-title">Retrieval Practice</h3>
+            <p class="bh-science-card-desc">A student who answers from memory instead of rereading a page builds a fact that survives the exam, not just the study session. Blast times each return to the point recall goes effortful, so it holds, week after week, right up to exam day.</p>
+          </div>
+
+          <div class="bh-science-card">
+            <h3 class="bh-science-card-title">Metacognition</h3>
+            <p class="bh-science-card-desc">A student who can tell real knowledge from a guess spends revision time where it actually matters, not on material that already holds, because Blast trains that exact judgment into every single session, week after week, right up to exam day.</p>
+          </div>
+        </div>
+
+        <div class="bh-science-visual">
+          <div class="bh-science-visual-title">The Forgetting Curve & Spaced Retrieval</div>
+          <img src="https://blastlearning.in/wp-content/uploads/2026/08/graph.png" alt="The Forgetting Curve" loading="lazy">
+          <p class="bh-science-visual-caption">Timed spaced revision resets the forgetting curve, securing facts into long-term memory.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. FEATURES SECTION -->
+  <section id="bh-features" class="bh-features-section">
+    <div class="bh-container">
+      <div class="bh-text-center">
+        <span class="bh-eyebrow">Features</span>
+        <h2 class="bh-section-title">What Your Personalized Tutoring System Includes</h2>
+        <p class="bh-section-intro">Every tool is built around proven learning science to diagnose gaps, build habits, and plan around your actual school tests.</p>
+      </div>
+
+      <div class="bh-features-grid">
+        <!-- Feature 1: Math Genius Maker -->
+        <div class="bh-feature-card">
+          <div>
+            <span class="bh-feature-badge bh-badge-diagnostic">Diagnostic by Design</span>
+            <h3 class="bh-feature-title">Math Genius Maker</h3>
+            <p class="bh-feature-body">A ready-made math course for Classes 5 to 12 that opens with the GAP Assessment, finds the earlier concept holding scores back and rebuilds from there. Included with Math Genius Maker.</p>
+          </div>
+          <div class="bh-feature-action">
+            <a href="https://blastlearning.in/courses/math-genius-maker/" class="bh-btn-link">Learn More <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- Feature 2: Study Guide -->
+        <div class="bh-feature-card">
+          <div>
+            <span class="bh-feature-badge bh-badge-intuitive">Intuitive by Design</span>
+            <h3 class="bh-feature-title">Study Guide</h3>
+            <p class="bh-feature-body">Turns your class material into a dated study plan with a lesson, an interactive podcast and three levels of study session, for any subject.</p>
+          </div>
+          <div class="bh-feature-action">
+            <a href="https://blastlearning.in/study-guide/" class="bh-btn-link">Learn More <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- Feature 3: Study Buddy -->
+        <div class="bh-feature-card">
+          <div>
+            <span class="bh-feature-badge bh-badge-accountable">Accountable by Design</span>
+            <h3 class="bh-feature-title">Study Buddy</h3>
+            <p class="bh-feature-body">A real companion, chosen by the family, turns every session into interactive study, not solo effort.</p>
+          </div>
+        </div>
+
+        <!-- Feature 4: Mind Coach -->
+        <div class="bh-feature-card">
+          <div>
+            <span class="bh-feature-badge bh-badge-resilient">Resilient by Design</span>
+            <h3 class="bh-feature-title">Mind Coach</h3>
+            <p class="bh-feature-body">Short lessons on focus, goal-setting and test-day composure, with a learning tip each time Blast builds a new plan.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. OBSERVED EVIDENCE / TESTIMONIALS (MOVED ABOVE PRICING) -->
+  <section id="bh-testimonials" class="bh-testimonials-section">
+    <div class="bh-container">
+      <div class="bh-text-center">
+        <span class="bh-eyebrow">Observed Evidence</span>
+        <h2 class="bh-section-title">What families and students say</h2>
+        <p class="bh-section-intro">Real results from students and parents across CBSE, ICSE, and competitive preparation.</p>
+      </div>
+
+      <div class="bh-testimonials-wrap">
+        <div class="bh-text-center">
+          <span class="bh-verified-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+            <span>Verified Testimonial</span>
+          </span>
+        </div>
+
+        <!-- Active Testimonial Card -->
+        <div class="bh-quote-card" id="bh-active-quote-card">
+          <p class="bh-quote-text" id="bh-quote-text">“Blast Learning showed me exactly which chapters I kept forgetting. My Science score went from 61 to 84 in one term. The spaced revision reminders are the real game-changer.”</p>
+          <div class="bh-quote-author-wrap">
+            <div class="bh-author-name" id="bh-author-name">A Student of Class 10 from Bangalore</div>
+            <div class="bh-author-tag" id="bh-author-tag">CBSE</div>
+          </div>
+        </div>
+
+        <!-- Carousel Navigation -->
+        <div class="bh-carousel-controls">
+          <button type="button" class="bh-carousel-btn" id="bh-prev-testimonial" aria-label="Previous testimonial">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          </button>
+          <div class="bh-carousel-dots" id="bh-testimonial-dots">
+            <!-- Rendered by JS -->
+          </div>
+          <button type="button" class="bh-carousel-btn" id="bh-next-testimonial" aria-label="Next testimonial">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. PRICING — SINGLE PLAN -->
+  <section id="bh-pricing" class="bh-pricing-section">
+    <div class="bh-container">
+      <div class="bh-text-center">
+        <span class="bh-eyebrow">Pricing</span>
+        <h2 class="bh-section-title">One Plan, Every Feature</h2>
+        <p class="bh-section-intro">Every feature is included in a single monthly plan, so there is no tier to choose and nothing to upgrade later.</p>
+      </div>
+
+      <div class="bh-pricing-card-wrap">
+        <div class="bh-pricing-card">
+          <span class="bh-inaugural-badge">Inaugural Price</span>
+          <div class="bh-plan-label">Complete Tutoring System</div>
+          <h3 class="bh-plan-title">Blast Learning Personalized Tutoring System</h3>
+          
+          <div class="bh-price-box">
+            <span class="bh-price-amount">₹1,699</span>
+            <span class="bh-price-period">/ month</span>
+          </div>
+
+          <p class="bh-price-notice">For signups before 15 December 2026. New subscriptions from 16 December are ₹3,600/month.</p>
+          <p class="bh-tax-note">GST and taxes extra.</p>
+
+          <ul class="bh-plan-bullets">
+            <li class="bh-plan-bullet-item">
+              <span class="bh-bullet-check">✓</span>
+              <span>Study plans built around your test dates</span>
+            </li>
+            <li class="bh-plan-bullet-item">
+              <span class="bh-bullet-check">✓</span>
+              <span>Study Guide for any subject, with lessons, podcasts and spaced study sessions</span>
+            </li>
+            <li class="bh-plan-bullet-item">
+              <span class="bh-bullet-check">✓</span>
+              <span>Math Genius Maker with the GAP Assessment</span>
+            </li>
+            <li class="bh-plan-bullet-item">
+              <span class="bh-bullet-check">✓</span>
+              <span>Mind Coach for focus and test-day composure</span>
+            </li>
+            <li class="bh-plan-bullet-item">
+              <span class="bh-bullet-check">✓</span>
+              <span>Class note-taker and Talk to Blast</span>
+            </li>
+            <li class="bh-plan-bullet-item">
+              <span class="bh-bullet-check">✓</span>
+              <span>Study Buddy and Parent Login</span>
+            </li>
+          </ul>
+
+          <a href="https://blastlearning.in/math-genius-maker/#Startyourtrial" class="bh-btn-primary">Start My 7-Day Free Trial</a>
+          <p class="bh-pricing-microcopy">Add a payment method to begin. You are charged from Day 8, and cancelling before then costs nothing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. FAQ ACCORDION -->
+  <section id="bh-faq" class="bh-faq-section">
+    <div class="bh-container">
+      <div class="bh-text-center">
+        <span class="bh-eyebrow">FAQ</span>
+        <h2 class="bh-section-title">Questions parents ask before getting started</h2>
+        <p class="bh-section-intro">Clear answers about our software, trials, daily routines, and how Blast works alongside school.</p>
+      </div>
+
+      <div class="bh-faq-accordion" id="bh-faq-accordion">
+        <!-- FAQ 1 -->
+        <div class="bh-faq-item active">
+          <button type="button" class="bh-faq-header" aria-expanded="true">
+            <span class="bh-faq-question">Is Blast Learning a tutoring platform?</span>
+            <span class="bh-faq-icon">+</span>
+          </button>
+          <div class="bh-faq-content">
+            <p>Blast Learning is a Personalized Tutoring System, which means the software does the work a tutor would do between classes: lessons are built from your own material, practice is set at the right difficulty and revision is planned around your test date. Live human tutors are not part of the subscription, and Blast works alongside any tuition or coaching your child already has.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="bh-faq-item">
+          <button type="button" class="bh-faq-header" aria-expanded="false">
+            <span class="bh-faq-question">How does the 7-day free trial work?</span>
+            <span class="bh-faq-icon">+</span>
+          </button>
+          <div class="bh-faq-content">
+            <p>You add a payment method through Razorpay when you sign up, and you get full access for seven days without being charged. A reminder is emailed to you the day before the trial ends. If you do nothing, your monthly plan begins on Day 8; if you would rather stop, cancel from My Subscription in your profile before then and nothing is charged.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="bh-faq-item">
+          <button type="button" class="bh-faq-header" aria-expanded="false">
+            <span class="bh-faq-question">What is a Study Buddy and how are they matched?</span>
+            <span class="bh-faq-icon">+</span>
+          </button>
+          <div class="bh-faq-content">
+            <p>A Study Buddy is a peer accountability partner working through aligned adaptive sessions, with progress tracked for both students.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="bh-faq-item">
+          <button type="button" class="bh-faq-header" aria-expanded="false">
+            <span class="bh-faq-question">How much time does a student need to spend each day?</span>
+            <span class="bh-faq-content-inner">
+            <p>Most students spend 45 minutes to 1.5 hours per day depending on their syllabus load. The AI optimizes study time so every minute is spent on high-priority material.</p>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 12. CLOSING CTA -->
+  <section id="bh-closing-cta" class="bh-closing-section">
+    <div class="bh-container">
+      <div class="bh-closing-box">
+        <span class="bh-closing-eyebrow">Personalized Tutoring System</span>
+        <h2 class="bh-closing-title">Add Tonight's Chapter and Study From a Finished Lesson</h2>
+        <p class="bh-closing-subhead">Seven days free, then ₹1,699/month at the inaugural price.</p>
+        <a href="https://blastlearning.in/math-genius-maker/#Startyourtrial" class="bh-btn-primary">Start My 7-Day Free Trial</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 13. GUIDED WALKTHROUGH MODAL -->
+  <div id="bh-guided-modal" class="bh-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="bh-modal-heading">
+    <div class="bh-modal-box">
+      <button type="button" class="bh-modal-close" id="bh-modal-close-btn" aria-label="Close modal">&times;</button>
+      <h3 class="bh-modal-title" id="bh-modal-heading">Get a Guided Walkthrough</h3>
+      <p class="bh-modal-desc">Schedule a 15-minute one-way screen share walkthrough with an academic counsellor to see how Blast personalizes lessons for your child's syllabus.</p>
+      
+      <form class="bh-modal-form" id="bh-walkthrough-form" onsubmit="event.preventDefault(); alert('Thank you! Our academic counsellor will contact you shortly.'); document.getElementById('bh-guided-modal').classList.remove('active');">
+        <div class="bh-form-group">
+          <label class="bh-form-label" for="bh-input-parent-name">Parent Name *</label>
+          <input type="text" id="bh-input-parent-name" class="bh-form-input" placeholder="e.g. Priya Sharma" required>
+        </div>
+        <div class="bh-form-group">
+          <label class="bh-form-label" for="bh-input-phone">WhatsApp / Mobile Number *</label>
+          <input type="tel" id="bh-input-phone" class="bh-form-input" placeholder="+91 98765 43210" required>
+        </div>
+        <div class="bh-form-group">
+          <label class="bh-form-label" for="bh-input-grade">Student's Current Class *</label>
+          <select id="bh-input-grade" class="bh-form-select" required>
+            <option value="" disabled selected>Select Class / Grade</option>
+            <option value="5">Class 5</option>
+            <option value="6">Class 6</option>
+            <option value="7">Class 7</option>
+            <option value="8">Class 8</option>
+            <option value="9">Class 9</option>
+            <option value="10">Class 10</option>
+            <option value="11">Class 11</option>
+            <option value="12">Class 12</option>
+            <option value="sat">SAT / Competitive Exams</option>
+          </select>
+        </div>
+        <button type="submit" class="bh-btn-primary">Book Free 15-Min Walkthrough</button>
+      </form>
+
+      <div class="bh-modal-direct">
+        <span>Prefer to talk directly? Call or WhatsApp us at </span>
+        <a href="tel:+918792697655">+91 87926 97655</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- FLOATING GUIDED HELP BUTTON (Section 12 spec) -->
+  <button type="button" class="bh-floating-help" id="bh-floating-help-btn" aria-label="Request Guided Help">
+    <span class="bh-floating-help-icon">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+    </span>
+    <span>Guided Help</span>
+  </button>
+
+  <!-- JAVASCRIPT: Accordion, Testimonials Carousel, Modal, and Setup Cards Interactivity -->
+  <script>
+    (function() {
+      // 1. Testimonials Carousel
+      var testimonials = [
+        {
+          quote: "Blast Learning showed me exactly which chapters I kept forgetting. My Science score went from 61 to 84 in one term. The spaced revision reminders are the real game-changer.",
+          author: "A Student of Class 10 from Bangalore",
+          tag: "CBSE"
+        },
+        {
+          quote: "I was scoring 55 in Physics mock tests. Blast's Metacognition Engine identified my weak chapters within the first week and built a custom plan. Ended up with 81 in boards.",
+          author: "A Student of Class 12 from Mumbai",
+          tag: "CBSE"
+        },
+        {
+          quote: "Grammar used to be a nightmare. The AI broke it into tiny daily chunks and quizzed me at exactly the right time. I went from D grades to consistently getting As.",
+          author: "A Student of Class 9 from Hyderabad",
+          tag: "English Mastery"
+        },
+        {
+          quote: "Trigonometry and integration used to vanish from my head overnight. After two months with the Math Genius plan, I actually remember the concepts a week later without re-reading.",
+          author: "A Student of Class 11 from Chennai",
+          tag: "Math Genius"
+        },
+        {
+          quote: "Blast's SAT plan is ruthlessly efficient. It tracked which question types I kept getting wrong and drilled those specifically. Went from 1090 to 1380 across three months.",
+          author: "A Student of Class 12 from Gurgaon",
+          tag: "SAT Prep"
+        },
+        {
+          quote: "The WhatsApp summary every evening tells me exactly what my son studied, for how long, and his retention score. I haven't had to nag him about studying in two months.",
+          author: "A Parent from Delhi",
+          tag: "Parent"
+        }
+      ];
+
+      var currentIndex = 0;
+      var quoteText = document.getElementById('bh-quote-text');
+      var authorName = document.getElementById('bh-author-name');
+      var authorTag = document.getElementById('bh-author-tag');
+      var dotsContainer = document.getElementById('bh-testimonial-dots');
+      var prevBtn = document.getElementById('bh-prev-testimonial');
+      var nextBtn = document.getElementById('bh-next-testimonial');
+
+      function renderDots() {
+        if (!dotsContainer) return;
+        dotsContainer.innerHTML = '';
+        testimonials.forEach(function(_, idx) {
+          var dot = document.createElement('button');
+          dot.type = 'button';
+          dot.className = 'bh-carousel-dot' + (idx === currentIndex ? ' active' : '');
+          dot.setAttribute('aria-label', 'Go to testimonial ' + (idx + 1));
+          dot.addEventListener('click', function() {
+            setTestimonial(idx);
+          });
+          dotsContainer.appendChild(dot);
+        });
+      }
+
+      function setTestimonial(idx) {
+        currentIndex = idx;
+        if (quoteText) quoteText.textContent = '“' + testimonials[currentIndex].quote + '”';
+        if (authorName) authorName.textContent = testimonials[currentIndex].author;
+        if (authorTag) authorTag.textContent = testimonials[currentIndex].tag;
+        renderDots();
+      }
+
+      if (prevBtn) {
+        prevBtn.addEventListener('click', function() {
+          var newIdx = (currentIndex - 1 + testimonials.length) % testimonials.length;
+          setTestimonial(newIdx);
+        });
+      }
+
+      if (nextBtn) {
+        nextBtn.addEventListener('click', function() {
+          var newIdx = (currentIndex + 1) % testimonials.length;
+          setTestimonial(newIdx);
+        });
+      }
+
+      renderDots();
+
+      // 2. FAQ Accordion
+      var faqItems = document.querySelectorAll('#blast-homepage .bh-faq-item');
+      faqItems.forEach(function(item) {
+        var header = item.querySelector('.bh-faq-header');
+        if (header) {
+          header.addEventListener('click', function() {
+            var isActive = item.classList.contains('active');
+            faqItems.forEach(function(other) {
+              other.classList.remove('active');
+              var h = other.querySelector('.bh-faq-header');
+              if (h) h.setAttribute('aria-expanded', 'false');
+            });
+            if (!isActive) {
+              item.classList.add('active');
+              header.setAttribute('aria-expanded', 'true');
+            }
+          });
+        }
+      });
+
+      // 3. Modal handling
+      var modal = document.getElementById('bh-guided-modal');
+      var triggerBtn = document.getElementById('bh-trigger-walkthrough');
+      var floatingHelpBtn = document.getElementById('bh-floating-help-btn');
+      var closeBtn = document.getElementById('bh-modal-close-btn');
+
+      function openModal() {
+        if (modal) modal.classList.add('active');
+      }
+
+      function closeModal() {
+        if (modal) modal.classList.remove('active');
+      }
+
+      if (triggerBtn) triggerBtn.addEventListener('click', openModal);
+      if (floatingHelpBtn) floatingHelpBtn.addEventListener('click', openModal);
+      if (closeBtn) closeBtn.addEventListener('click', closeModal);
+
+      if (modal) {
+        modal.addEventListener('click', function(e) {
+          if (e.target === modal) closeModal();
+        });
+      }
+
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && modal && modal.classList.contains('active')) {
+          closeModal();
+        }
+      });
+
+      // 4. Hero setup cards interactive feedback
+      var setupCards = document.querySelectorAll('#blast-homepage .bh-setup-card');
+      setupCards.forEach(function(card) {
+        card.addEventListener('click', function() {
+          var inputType = card.getAttribute('data-input');
+          // Smooth scroll to Four Ways or Bring Material
+          var target = document.getElementById('bh-bring-material');
+          if (target) {
+            target.scrollIntoView({ behavior: 'smooth' });
+          }
+        });
+      });
+    })();
+  </script>
+</div>
