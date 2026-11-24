@@ -1,8 +1,16 @@
 # Asset Manifest — Blast Learning Homepage Redesign
 
-All assets referenced in `homepage-elementor.html` use live WordPress CDN URLs already hosted on `blastlearning.in`. No external broken links or un-uploaded local files are referenced.
+All assets referenced in `homepage-elementor.html` are self-sustaining or hosted on the live WordPress CDN (`blastlearning.in`).
 
-## 1. CDN Hosted Images
+## 1. Hero Campaign Visual (Generated & Theme-Aligned)
+
+| Asset Name | Usage | Local Path & WordPress CDN URL | Details |
+|---|---|---|---|
+| **Hero Study Visual** | Hero Right Showcase (`#bh-hero`) | `assets/hero_personalized_tutoring.jpg` <br> `wordpress-package/homepage/assets/hero_personalized_tutoring.jpg` | High-res editorial photo (1200×896, 155 KB) depicting an authentic Indian student with a personalized study roadmap on a modern laptop, textbook notes, and subtle Berry & Cerulean brand highlights. Embedded directly as self-sustaining base64 data URI in HTML and stored as JPEG for WordPress Media Library. |
+
+---
+
+## 2. CDN Hosted Images & Illustrations
 
 | Asset Name | Usage | Live WordPress URL | Dimensions |
 |---|---|---|---|
@@ -19,13 +27,7 @@ All assets referenced in `homepage-elementor.html` use live WordPress CDN URLs a
 
 ---
 
-## 2. Typography
+## 3. Typography & Inline Icons
 
-- **Headings, UI, Body, CTAs**: Montserrat (`400`, `500`, `600`, `700`, `800`) via Google Fonts.
-- **Editorial Pull Quotes**: Newsreader (`400 italic`, `600 italic`) via Google Fonts.
-
----
-
-## 3. Inline Vector Icons (SVG)
-
-All icons in the Study Setup App Mockup, Four Ways cards, Bring Your Material input cards, and controls are rendered as crisp, zero-dependency inline SVGs matching the brand palette (Berry `#A8005A` and Cerulean `#0960A0`).
+- **Typography**: Google Fonts Montserrat (`400`, `500`, `600`, `700`, `800`) and Newsreader (`400 italic`, `600 italic`).
+- **Icons**: Crisp inline SVG vector icons for all interactive UI cards, badges, and modal controls, avoiding external icon fonts or slow font downloads.
