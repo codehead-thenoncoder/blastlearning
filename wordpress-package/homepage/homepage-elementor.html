@@ -1341,7 +1341,7 @@
 }
 
 #blast-homepage .bh-faq-content {
-  display: none;
+  display: none !important;
   padding: 0 24px 24px 24px;
   font-size: 0.9375rem;
   color: var(--bh-slate);
@@ -1352,7 +1352,7 @@
 }
 
 #blast-homepage .bh-faq-item.active .bh-faq-content {
-  display: block;
+  display: block !important;
 }
 
 /* ====================================================================
@@ -1424,10 +1424,12 @@
 
 /* ====================================================================
    13. GUIDED WALKTHROUGH MODAL (#bh-guided-modal)
-   Protected with display: none !important by default so it never renders inline!
+   Triple-locked: display:none + visibility:hidden + pointer-events:none
    ==================================================================== */
 #blast-homepage .bh-modal-overlay {
   display: none !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
   position: fixed !important;
   top: 0 !important;
   left: 0 !important;
@@ -1439,12 +1441,13 @@
   align-items: center !important;
   justify-content: center !important;
   padding: 20px !important;
-  opacity: 0;
-  transition: opacity 0.25s ease;
+  opacity: 0 !important;
 }
 
 #blast-homepage .bh-modal-overlay.active {
   display: flex !important;
+  visibility: visible !important;
+  pointer-events: auto !important;
   opacity: 1 !important;
 }
 
@@ -2141,13 +2144,13 @@
   </section>
 
   <!-- 13. GUIDED WALKTHROUGH MODAL (SAFEGUARDED WITH INLINE STYLE) -->
-  <div id="bh-guided-modal" class="bh-modal-overlay" style="display: none;" role="dialog" aria-modal="true" aria-labelledby="bh-modal-heading">
+  <div id="bh-guided-modal" class="bh-modal-overlay" style="display:none!important;visibility:hidden!important;pointer-events:none!important;" role="dialog" aria-modal="true" aria-labelledby="bh-modal-heading">
     <div class="bh-modal-box">
       <button type="button" class="bh-modal-close" id="bh-modal-close-btn" aria-label="Close modal">&times;</button>
       <h3 class="bh-modal-title" id="bh-modal-heading">Get a Guided Walkthrough</h3>
       <p class="bh-modal-desc">Schedule a 15-minute one-way screen share walkthrough with an academic counsellor to see how Blast personalizes lessons for your child's syllabus.</p>
       
-      <form class="bh-modal-form" id="bh-walkthrough-form" onsubmit="event.preventDefault(); alert('Thank you! Our academic counsellor will contact you shortly.'); document.getElementById('bh-guided-modal').classList.remove('active'); document.getElementById('bh-guided-modal').style.display='none';">
+      <form class="bh-modal-form" id="bh-walkthrough-form" onsubmit="event.preventDefault(); alert('Thank you! Our academic counsellor will contact you shortly.'); var m=document.getElementById('bh-guided-modal'); m.classList.remove('active'); m.style.setProperty('display','none','important'); m.style.setProperty('visibility','hidden','important'); m.style.setProperty('pointer-events','none','important');">
         <div class="bh-form-group">
           <label class="bh-form-label" for="bh-input-parent-name">Parent Name *</label>
           <input type="text" id="bh-input-parent-name" class="bh-form-input" placeholder="e.g. Priya Sharma" required>
@@ -2302,7 +2305,9 @@
 
       function openModal() {
         if (modal) {
-          modal.style.display = 'flex';
+          modal.style.setProperty('display', 'flex', 'important');
+          modal.style.setProperty('visibility', 'visible', 'important');
+          modal.style.setProperty('pointer-events', 'auto', 'important');
           modal.classList.add('active');
         }
       }
@@ -2310,7 +2315,9 @@
       function closeModal() {
         if (modal) {
           modal.classList.remove('active');
-          modal.style.display = 'none';
+          modal.style.setProperty('display', 'none', 'important');
+          modal.style.setProperty('visibility', 'hidden', 'important');
+          modal.style.setProperty('pointer-events', 'none', 'important');
         }
       }
 
