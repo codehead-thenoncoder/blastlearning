@@ -1737,9 +1737,8 @@
 
 #blast-homepage .bh-science-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, 1fr);
   gap: 32px;
-  margin-bottom: 36px;
 }
 
 @media (max-width: 900px) {
@@ -1747,53 +1746,58 @@
 }
 
 #blast-homepage .bh-science-card {
-  padding: 38px 34px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
   height: 100%;
+  text-align: left;
+}
+
+#blast-homepage .bh-science-media {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #F4F7FA;
+  border: 1px solid var(--bh-border-light);
+  margin-bottom: 22px;
+  flex-shrink: 0;
+}
+
+#blast-homepage .bh-science-media img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+#blast-homepage .bh-science-card:hover .bh-science-media:not(.bh-science-media--chart) img {
+  transform: scale(1.03);
+}
+
+#blast-homepage .bh-science-media--chart {
+  background: #FFFFFF;
+  padding: 10px;
+}
+
+#blast-homepage .bh-science-media--chart img {
+  object-fit: contain;
 }
 
 #blast-homepage .bh-science-card-title {
-  font-size: 1.4rem;
+  font-size: 1.35rem;
   font-weight: 800;
   color: var(--bh-slate);
-  margin-bottom: 14px;
+  margin-bottom: 12px;
+  letter-spacing: -0.02em;
 }
 
 #blast-homepage .bh-science-card-desc {
-  font-size: 0.98rem;
+  font-size: 0.96rem;
   color: var(--bh-muted);
-  line-height: 1.75;
-}
-
-#blast-homepage .bh-science-visual-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 32px;
-}
-
-@media (max-width: 900px) {
-  #blast-homepage .bh-science-visual-grid { grid-template-columns: 1fr; }
-}
-
-#blast-homepage .bh-science-graph-box {
-  padding: 32px;
-  text-align: center;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
-
-#blast-homepage .bh-science-graph-box img {
-  margin: 0 auto 18px auto;
-  max-height: 300px;
-  width: 100%;
-  object-fit: contain;
-  border-radius: 14px;
-}
-
-#blast-homepage .bh-science-graph-caption {
-  font-size: 0.875rem;
-  color: var(--bh-muted);
-  font-weight: 600;
+  line-height: 1.7;
+  margin: 0;
 }
 
 /* ====================================================================
@@ -2658,8 +2662,8 @@
 
       <div class="bh-science-grid">
         <div class="bh-card bh-science-card">
-          <div class="bh-flat-icon" style="margin-bottom:20px;">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 14"></polyline></svg>
+          <div class="bh-science-media">
+            <img src="assets/science_spaced_repetition.jpg" alt="Spaced Repetition and Active Retrieval Neural Cycle Diagram" loading="lazy">
           </div>
           <h3 class="bh-science-card-title">Spaced Repetition &amp; Retrieval</h3>
           <p class="bh-science-card-desc">
@@ -2668,28 +2672,33 @@
         </div>
 
         <div class="bh-card bh-science-card">
-          <div class="bh-flat-icon" style="margin-bottom:20px;">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+          <div class="bh-science-media">
+            <img src="assets/science_metacognition.jpg" alt="Metacognition Self-Calibration and Optical Focus Illustration" loading="lazy">
           </div>
           <h3 class="bh-science-card-title">Metacognition</h3>
           <p class="bh-science-card-desc">
             A student who can tell real knowledge from a guess spends revision time where it actually matters, not on material that already holds, because Blast trains that exact judgment into every single session, week after week, right up to exam day.
           </p>
         </div>
-      </div>
 
-      <div class="bh-science-visual-grid">
-        <div class="bh-card bh-science-graph-box">
-          <img src="https://blastlearning.in/wp-content/uploads/2026/08/graph.png" alt="Ebbinghaus Forgetting Curve and Spaced Repetition Recall Graph" loading="lazy">
-          <div class="bh-science-graph-caption">
-            Ebbinghaus Forgetting Curve vs. Blast Learning Spaced Retrieval Cycles
+        <div class="bh-card bh-science-card">
+          <div class="bh-science-media bh-science-media--chart">
+            <img src="https://blastlearning.in/wp-content/uploads/2026/08/graph.png" alt="Ebbinghaus Forgetting Curve vs. Blast Learning Spaced Retrieval Cycles" loading="lazy">
           </div>
+          <h3 class="bh-science-card-title">The Forgetting Curve</h3>
+          <p class="bh-science-card-desc">
+            Without timely recall, newly studied material decays along Ebbinghaus's curve. Blast interrupts that drop right before retention slips, using spaced retrieval cycles that strengthen memory traces across every interval leading up to exam day.
+          </p>
         </div>
-        <div class="bh-card bh-science-graph-box">
-          <img src="assets/gap_assessment_engine.jpg" alt="GAP Assessment Prerequisite Dependency Architecture" loading="lazy" style="object-fit:cover;">
-          <div class="bh-science-graph-caption">
-            GAP Assessment Prerequisite Node Mapping &amp; Targeted Rebuild Engine
+
+        <div class="bh-card bh-science-card">
+          <div class="bh-science-media">
+            <img src="assets/gap_assessment_engine.jpg" alt="GAP Assessment Prerequisite Node Mapping and Targeted Rebuild Engine" loading="lazy">
           </div>
+          <h3 class="bh-science-card-title">Prerequisite Dependency Mapping</h3>
+          <p class="bh-science-card-desc">
+            When a student gets stuck on a topic, the root gap often sits one or two chapters back. Blast's GAP Assessment traces prerequisite dependencies, locates weak foundational nodes, and rebuilds them before advancing further.
+          </p>
         </div>
       </div>
     </div>

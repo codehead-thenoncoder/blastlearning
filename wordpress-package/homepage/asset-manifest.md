@@ -7,6 +7,8 @@ All assets referenced in `homepage-elementor.html` and `index.html` are clean, v
 | Asset Name | Section | Path | Details |
 |---|---|---|---|
 | **Hero Study Visual** | Hero Showcase (`#bh-hero`) | `assets/hero_personalized_tutoring.jpg`<br>`wordpress-package/homepage/assets/hero_personalized_tutoring.jpg` | 1200×896 JPEG (156 KB). Referenced locally in `index.html` and embedded cleanly in `homepage-elementor.html`. |
+| **Spaced Repetition & Retrieval Visual** | Science of Learning (`#bh-science`) | `assets/science_spaced_repetition.jpg`<br>`wordpress-package/homepage/assets/science_spaced_repetition.jpg` | 1200×670 optimized JPEG (50 KB) illustrating progressive memory retrieval cycles. |
+| **Metacognition Visual** | Science of Learning (`#bh-science`) | `assets/science_metacognition.jpg`<br>`wordpress-package/homepage/assets/science_metacognition.jpg` | 1200×670 optimized JPEG (51 KB) illustrating self-calibration and optical focus. |
 | **GAP Assessment Engine** | Science of Learning (`#bh-science`) | `assets/gap_assessment_engine.jpg`<br>`wordpress-package/homepage/assets/gap_assessment_engine.jpg` | 1200×670 optimized JPEG (50 KB) illustrating prerequisite dependency tracing. |
 | **Brand Logos** | Global Header 55 / Footer 185 | `https://blastlearning.in/wp-content/uploads/2026/08/logo-1.png`<br>`https://blastlearning.in/wp-content/uploads/2026/09/logo-1024x683.png` | Official Blast Learning India logos with local `assets/` fallbacks. |
 
