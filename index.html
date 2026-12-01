@@ -1702,32 +1702,16 @@
   text-align: left;
 }
 
-#blast-homepage .bh-science-icon-wrap {
-  width: 72px;
-  height: 72px;
-  border-radius: 18px;
-  background: linear-gradient(135deg, rgba(237, 30, 121, 0.08) 0%, rgba(0, 140, 211, 0.09) 100%);
-  border: 1px solid rgba(168, 0, 90, 0.18);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  margin-bottom: 24px;
-  flex-shrink: 0;
-  box-shadow: 0 6px 18px -6px rgba(0, 140, 211, 0.18);
-  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease, border-color 0.35s ease;
+#blast-homepage .bh-science-card .bh-flat-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 15px;
+  margin-bottom: 22px;
 }
 
-#blast-homepage .bh-science-card:hover .bh-science-icon-wrap {
-  transform: translateY(-2px) scale(1.04);
-  border-color: rgba(237, 30, 121, 0.42);
-  box-shadow: 0 12px 28px -8px rgba(168, 0, 90, 0.25), 0 4px 12px -4px rgba(0, 140, 211, 0.2);
-}
-
-#blast-homepage .bh-science-icon-wrap svg {
-  width: 40px;
-  height: 40px;
-  display: block;
-  overflow: visible;
+#blast-homepage .bh-science-card .bh-flat-icon svg {
+  width: 26px;
+  height: 26px;
 }
 
 @keyframes bh-sci-spin {
@@ -1735,78 +1719,49 @@
   100% { transform: rotate(360deg); }
 }
 
-@keyframes bh-sci-pulse {
-  0%, 100% { transform: scale(1); opacity: 0.85; }
-  50% { transform: scale(1.28); opacity: 1; }
+@keyframes bh-sci-beat {
+  0%, 100% { transform: scale(1); opacity: 0.78; }
+  50% { transform: scale(1.18); opacity: 1; }
 }
 
-@keyframes bh-sci-ring-breathe {
-  0%, 100% { transform: scale(0.88); opacity: 0.55; }
-  50% { transform: scale(1.12); opacity: 1; }
+@keyframes bh-sci-calibrate {
+  0%, 100% { transform: rotate(-28deg); }
+  50% { transform: rotate(16deg); }
 }
 
-@keyframes bh-sci-scan {
-  0%, 100% { transform: translateX(-2px); }
-  50% { transform: translateX(2px); }
-}
-
-@keyframes bh-sci-dash-flow {
-  0% { stroke-dashoffset: 28; }
+@keyframes bh-sci-flow {
+  0% { stroke-dashoffset: 26; }
   100% { stroke-dashoffset: 0; }
 }
 
-@keyframes bh-sci-trace {
-  0% { stroke-dashoffset: 56; }
-  100% { stroke-dashoffset: 0; }
+#blast-homepage .bh-sci-spin-grp {
+  transform-origin: 12px 12px;
+  animation: bh-sci-spin 9s linear infinite;
 }
 
-#blast-homepage .bh-sci-orbit {
-  transform-origin: 20px 20px;
-  animation: bh-sci-spin 7.5s linear infinite;
-}
-
-#blast-homepage .bh-sci-core-pulse {
+#blast-homepage .bh-sci-beat {
   transform-box: fill-box;
   transform-origin: center;
-  animation: bh-sci-pulse 2.2s ease-in-out infinite;
+  animation: bh-sci-beat 2.4s ease-in-out infinite;
 }
 
-#blast-homepage .bh-sci-iris-ring {
-  transform-box: fill-box;
-  transform-origin: center;
-  animation: bh-sci-ring-breathe 2.8s ease-in-out infinite;
+#blast-homepage .bh-sci-needle {
+  transform-origin: 12px 14px;
+  animation: bh-sci-calibrate 3.2s ease-in-out infinite;
 }
 
-#blast-homepage .bh-sci-lens-scan {
-  transform-box: fill-box;
-  transform-origin: center;
-  animation: bh-sci-scan 3.4s ease-in-out infinite;
-}
-
-#blast-homepage .bh-sci-curve-active {
-  stroke-dasharray: 28 28;
-  animation: bh-sci-trace 2.4s linear infinite;
-}
-
-#blast-homepage .bh-sci-peak-1 { transform-box: fill-box; transform-origin: center; animation: bh-sci-pulse 2.4s ease-in-out infinite 0.15s; }
-#blast-homepage .bh-sci-peak-2 { transform-box: fill-box; transform-origin: center; animation: bh-sci-pulse 2.4s ease-in-out infinite 0.75s; }
-#blast-homepage .bh-sci-peak-3 { transform-box: fill-box; transform-origin: center; animation: bh-sci-pulse 2.4s ease-in-out infinite 1.35s; }
-
-#blast-homepage .bh-sci-flow-link {
-  stroke-dasharray: 4 3;
-  animation: bh-sci-dash-flow 1.8s linear infinite;
+#blast-homepage .bh-sci-trend-wave,
+#blast-homepage .bh-sci-net-flow {
+  stroke-dasharray: 12 14;
+  animation: bh-sci-flow 2s linear infinite;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  #blast-homepage .bh-sci-orbit,
-  #blast-homepage .bh-sci-core-pulse,
-  #blast-homepage .bh-sci-iris-ring,
-  #blast-homepage .bh-sci-lens-scan,
-  #blast-homepage .bh-sci-curve-active,
-  #blast-homepage .bh-sci-peak-1,
-  #blast-homepage .bh-sci-peak-2,
-  #blast-homepage .bh-sci-peak-3,
-  #blast-homepage .bh-sci-flow-link {
+  #blast-homepage .bh-sci-spin-grp,
+  #blast-homepage .bh-sci-beat,
+  #blast-homepage .bh-sci-needle,
+  #blast-homepage .bh-sci-trend-wave,
+  #blast-homepage .bh-sci-net-flow {
     animation: none;
   }
 }
@@ -2662,16 +2617,15 @@
 
       <div class="bh-science-grid">
         <div class="bh-card bh-science-card">
-          <div class="bh-science-icon-wrap" aria-hidden="true">
-            <svg viewBox="0 0 40 40" fill="none">
-              <g class="bh-sci-orbit">
-                <path d="M20 6.5A13.5 13.5 0 0 1 32.5 15" stroke="#008CD3" stroke-width="2.4" stroke-linecap="round"/>
-                <polyline points="29 15.5 33 15.8 33.8 11.8" stroke="#008CD3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M20 33.5A13.5 13.5 0 0 1 7.5 25" stroke="#ED1E79" stroke-width="2.4" stroke-linecap="round"/>
-                <polyline points="11 24.5 7 24.2 6.2 28.2" stroke="#ED1E79" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <div class="bh-flat-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <g class="bh-sci-spin-grp">
+                <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"></path>
+                <path d="M21 3v5h-5"></path>
+                <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"></path>
+                <path d="M8 16H3v5"></path>
               </g>
-              <circle cx="20" cy="20" r="6.5" stroke="#008CD3" stroke-width="1.6" stroke-dasharray="2.5 2.5" opacity="0.65"/>
-              <circle class="bh-sci-core-pulse" cx="20" cy="20" r="3.4" fill="#ED1E79"/>
+              <circle class="bh-sci-beat" cx="12" cy="12" r="2" fill="currentColor" stroke="none"></circle>
             </svg>
           </div>
           <h3 class="bh-science-card-title">Spaced Repetition &amp; Retrieval</h3>
@@ -2681,14 +2635,11 @@
         </div>
 
         <div class="bh-card bh-science-card">
-          <div class="bh-science-icon-wrap" aria-hidden="true">
-            <svg viewBox="0 0 40 40" fill="none">
-              <path d="M4.5 20C8.8 12.2 14 9 20 9C26 9 31.2 12.2 35.5 20C31.2 27.8 26 31 20 31C14 31 8.8 27.8 4.5 20Z" stroke="#008CD3" stroke-width="2.2" stroke-linejoin="round"/>
-              <circle class="bh-sci-iris-ring" cx="20" cy="20" r="7.2" stroke="#ED1E79" stroke-width="1.8" stroke-dasharray="3 2"/>
-              <g class="bh-sci-lens-scan">
-                <circle cx="20" cy="20" r="4.2" fill="#0F172A"/>
-                <circle cx="21.2" cy="18.8" r="1.4" fill="#00DFD8"/>
-              </g>
+          <div class="bh-flat-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3.34 19a10 10 0 1 1 17.32 0"></path>
+              <path class="bh-sci-needle" d="M12 14l4-4"></path>
+              <circle cx="12" cy="14" r="1.5" fill="currentColor" stroke="none"></circle>
             </svg>
           </div>
           <h3 class="bh-science-card-title">Metacognition</h3>
@@ -2698,15 +2649,11 @@
         </div>
 
         <div class="bh-card bh-science-card">
-          <div class="bh-science-icon-wrap" aria-hidden="true">
-            <svg viewBox="0 0 40 40" fill="none">
-              <path d="M7 8V32H34" stroke="#64748B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M7 11.5C13 24.5 22 28.5 33 29.5" stroke="#ED1E79" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="2.5 2.5" opacity="0.5"/>
-              <path d="M7 11.5Q11 21 15 13L15 11Q19.5 18 24 12L24 10.5Q28.5 15.5 33 11" stroke="#008CD3" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" opacity="0.28"/>
-              <path class="bh-sci-curve-active" d="M7 11.5Q11 21 15 13L15 11Q19.5 18 24 12L24 10.5Q28.5 15.5 33 11" stroke="#008CD3" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
-              <circle class="bh-sci-peak-1" cx="15" cy="11" r="2.2" fill="#ED1E79"/>
-              <circle class="bh-sci-peak-2" cx="24" cy="10.5" r="2.2" fill="#ED1E79"/>
-              <circle class="bh-sci-peak-3" cx="33" cy="11" r="2.4" fill="#008CD3"/>
+          <div class="bh-flat-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 3v18h18"></path>
+              <path opacity="0.28" d="M7 10l3.5 5 3-6.5 3 4.5 3.5-5.5"></path>
+              <path class="bh-sci-trend-wave" d="M7 10l3.5 5 3-6.5 3 4.5 3.5-5.5"></path>
             </svg>
           </div>
           <h3 class="bh-science-card-title">The Forgetting Curve</h3>
@@ -2716,18 +2663,13 @@
         </div>
 
         <div class="bh-card bh-science-card">
-          <div class="bh-science-icon-wrap" aria-hidden="true">
-            <svg viewBox="0 0 40 40" fill="none">
-              <line x1="29.5" y1="30" x2="25" y2="21" stroke="#008CD3" stroke-width="1.8" opacity="0.45"/>
-              <line x1="25" y1="20" x2="20.5" y2="10.5" stroke="#008CD3" stroke-width="1.8" opacity="0.45"/>
-              <line class="bh-sci-flow-link" x1="10.5" y1="30" x2="15" y2="20.5" stroke="#ED1E79" stroke-width="2.2" stroke-linecap="round"/>
-              <line class="bh-sci-flow-link" x1="15" y1="20" x2="19.5" y2="10.5" stroke="#008CD3" stroke-width="2.2" stroke-linecap="round"/>
-              <circle class="bh-sci-core-pulse" cx="10" cy="30.5" r="5" fill="#ED1E79" opacity="0.22"/>
-              <circle cx="10" cy="30.5" r="3" fill="#ED1E79"/>
-              <circle cx="30" cy="30.5" r="2.8" fill="#FFFFFF" stroke="#008CD3" stroke-width="2"/>
-              <circle cx="15" cy="20" r="2.8" fill="#FFFFFF" stroke="#008CD3" stroke-width="2"/>
-              <circle cx="25" cy="20" r="2.8" fill="#FFFFFF" stroke="#008CD3" stroke-width="2"/>
-              <circle cx="20" cy="9.5" r="3.4" fill="#008CD3"/>
+          <div class="bh-flat-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="9.5" y="3" width="5" height="5" rx="1"></rect>
+              <rect x="15.5" y="16" width="5" height="5" rx="1"></rect>
+              <rect class="bh-sci-beat" x="3.5" y="16" width="5" height="5" rx="1"></rect>
+              <path opacity="0.28" d="M6 16v-3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v3 M12 12V8"></path>
+              <path class="bh-sci-net-flow" d="M6 16v-3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v3 M12 12V8"></path>
             </svg>
           </div>
           <h3 class="bh-science-card-title">Prerequisite Dependency Mapping</h3>
