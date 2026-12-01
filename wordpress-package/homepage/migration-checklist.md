@@ -10,7 +10,7 @@
   5. Science of Learning (`#bh-science`) — Uniform 2×2 image-led cards: Spaced Repetition (`science_spaced_repetition.jpg`), Metacognition (`science_metacognition.jpg`), The Forgetting Curve (`graph.png`), and Prerequisite Dependency Mapping (`gap_assessment_engine.jpg`)
   6. Features (`#bh-features`) — `GAP Assessment`, `Study Guide`, `Study Buddy`, `Mind Coach`
   7. Observed Evidence / Testimonials (`#bh-testimonials`) — 6 real student/parent reviews on light canvas
-  8. Courses & Pricing (`#bh-pricing`) — `Independent` (₹1,299/month) & `Complete` (₹1,699/month)
+  8. Pricing (`#bh-pricing`) — Single-plan `All-Access Membership: Complete AI Tutor & Mastery Platform` (₹1,699/month after 7-day free trial) matching `https://blastlearning.in/courses-personalized-ai-tutor/`
   9. FAQ Accordion (`#bh-faq`) — 4 clean full-width expanding rows
   10. Closing CTA (`#bh-closing-cta`) — Dark navy anchor matching live closing callout
   11. Coexists cleanly between WordPress Theme Builder Global Header (ID 55) & Footer (ID 185)

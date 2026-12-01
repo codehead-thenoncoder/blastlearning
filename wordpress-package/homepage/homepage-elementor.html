@@ -923,23 +923,52 @@
   background-color: #FFFFFF;
 }
 
-#blast-homepage .bh-pricing-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 36px;
-  max-width: 1040px;
+#blast-homepage .bh-pricing-single {
+  max-width: 640px;
   margin: 52px auto 0 auto;
-  align-items: stretch;
-}
-
-@media (max-width: 860px) {
-  #blast-homepage .bh-pricing-grid { grid-template-columns: 1fr; }
 }
 
 #blast-homepage .bh-pricing-card {
-  padding: 44px 38px;
+  padding: 44px 40px;
   display: flex;
   flex-direction: column;
+}
+
+@media (max-width: 640px) {
+  #blast-homepage .bh-pricing-card { padding: 32px 24px; }
+}
+
+#blast-homepage .bh-plan-kicker-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+#blast-homepage .bh-plan-kicker {
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--bh-cerulean);
+}
+
+#blast-homepage .bh-plan-trial-tag {
+  font-size: 0.76rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--bh-berry);
+}
+
+#blast-homepage .bh-pricing-compat {
+  text-align: center;
+  margin-top: 24px;
+  font-size: 0.85rem;
+  color: var(--bh-muted);
+  font-weight: 500;
 }
 
 #blast-homepage .bh-plan-header {
@@ -1792,104 +1821,62 @@
   <section id="bh-pricing" class="bh-pricing-section">
     <div class="bh-container">
       <div class="bh-text-center">
-        <h2 class="bh-section-title">Retention holds because every Blast Learning course runs on science</h2>
+        <h2 class="bh-section-title">Seven days free. Then one price.</h2>
         <p class="bh-section-intro">
-          GAP Assessment finds the gap, spaced repetition and retrieval practice make sure it never reopens, and Mind Coach keeps focus steady enough to use it under pressure.
+          Card at signup, charged on day 8. Cancel inside the 7-day trial and pay nothing. Full unrestricted access to all 6 subjects.
         </p>
       </div>
 
-      <div class="bh-pricing-grid">
-        <!-- Plan 1 -->
-        <div class="bh-card bh-pricing-card">
-          <div class="bh-plan-header">
-            <h3 class="bh-plan-title">Independent</h3>
-            <div class="bh-plan-subtitle">Math Genius Maker</div>
-            <p class="bh-plan-desc">
-              Your student stops practicing at the wrong level. The GAP Assessment finds the gaps that cost marks before the exam does.
-            </p>
-            <div class="bh-price-box">
-              <span class="bh-price-currency">₹</span>
-              <span class="bh-price-amount">1,299</span>
-              <span class="bh-price-period">/month</span>
-            </div>
-            <div class="bh-price-tax">GST and taxes extra.</div>
-          </div>
-
-          <div class="bh-plan-features-label">What's Included</div>
-          <ul class="bh-plan-features">
-            <li class="bh-plan-feature-item">
-              <span class="bh-check-wrap bh-check-wrap-cerulean"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
-              <span><strong>Mind Coach</strong> for focus, goal-setting, and test-day composure</span>
-            </li>
-            <li class="bh-plan-feature-item">
-              <span class="bh-check-wrap bh-check-wrap-cerulean"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
-              <span><strong>Personalized practice path</strong> by topic</span>
-            </li>
-            <li class="bh-plan-feature-item">
-              <span class="bh-check-wrap bh-check-wrap-cerulean"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
-              <span><strong>500+ adaptive problems</strong>, calibrated to the right difficulty</span>
-            </li>
-            <li class="bh-plan-feature-item">
-              <span class="bh-check-wrap bh-check-wrap-cerulean"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
-              <span><strong>Continuous assessment</strong> &amp; metacognition feedback</span>
-            </li>
-          </ul>
-
-          <div class="bh-plan-footer">
-            <a href="https://blastlearning.in/math-genius-maker/#Startyourtrial" class="bh-btn-outline-dark" style="width:100%;">
-              Start 14-day Free Trial
-            </a>
-            <div class="bh-plan-trust">No credit card required</div>
-          </div>
-        </div>
-
-        <!-- Plan 2 -->
+      <div class="bh-pricing-single">
         <div class="bh-card bh-card-featured bh-pricing-card">
           <div class="bh-plan-header">
-            <h3 class="bh-plan-title">Complete</h3>
-            <div class="bh-plan-subtitle">Math Genius Maker + Study Guide + Study Buddy</div>
-            <p class="bh-plan-desc">
-              Everything in Independent, plus a system built from your student&#8217;s own class material and a real person studying alongside them.
-            </p>
+            <div class="bh-plan-kicker-row">
+              <span class="bh-plan-kicker">ALL-ACCESS MEMBERSHIP</span>
+              <span class="bh-plan-trial-tag">7-DAY FREE TRIAL</span>
+            </div>
+            <h3 class="bh-plan-title">Complete AI Tutor &amp; Mastery Platform</h3>
             <div class="bh-price-box">
               <span class="bh-price-currency">₹</span>
               <span class="bh-price-amount">1,699</span>
-              <span class="bh-price-period">/month</span>
+              <span class="bh-price-period">/ month</span>
             </div>
-            <div class="bh-price-tax">GST and taxes extra.</div>
+            <p class="bh-plan-desc" style="margin-top:12px;">
+              <strong>₹0 charged today.</strong> Full access to all 6 subjects. Cancel inside the 7-day trial with 1 click and pay nothing.
+            </p>
           </div>
 
-          <div class="bh-plan-features-label">Everything in Independent, Plus</div>
+          <div class="bh-plan-features-label">Everything Included:</div>
           <ul class="bh-plan-features">
             <li class="bh-plan-feature-item">
               <span class="bh-check-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
-              <span><strong>Everything in Independent</strong></span>
+              <span><strong>All 6 Core Programs:</strong> Math Genius Maker, Science, English, Social Studies, Mind Coach &amp; JEE / NEET Foundation</span>
             </li>
             <li class="bh-plan-feature-item">
               <span class="bh-check-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
-              <span><strong>Study Guide</strong> turns class notes into a full course, any subject, not just math</span>
+              <span><strong>Teacher-Calibrated Rhythms:</strong> Upload school notes, lectures &amp; slides for custom homework alignment</span>
             </li>
             <li class="bh-plan-feature-item">
               <span class="bh-check-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
-              <span><strong>Study Buddy</strong> enables interactive study with a buddy your student chooses, a sibling, teacher, parent, mentor, friend, or classmate, anyone invested in their success</span>
+              <span><strong>Parent Dashboard &amp; Weekly WhatsApp:</strong> Verified progress, study streaks &amp; real-time mastery tracking</span>
             </li>
             <li class="bh-plan-feature-item">
               <span class="bh-check-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
-              <span><strong>Adaptive question sets</strong> synchronized between both partners</span>
-            </li>
-            <li class="bh-plan-feature-item">
-              <span class="bh-check-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
-              <span><strong>Parent Login</strong> to check on student progress</span>
+              <span><strong>Adaptive Goldilocks Challenge Engine:</strong> Just-hard-enough practice without overwhelm or boredom</span>
             </li>
           </ul>
 
           <div class="bh-plan-footer">
-            <a href="https://blastlearning.in/math-genius-maker/#Startyourtrial" class="bh-btn-primary" style="width:100%;">
-              Start 14-day Free Trial
+            <a href="https://blastlearning.in/courses-personalized-ai-tutor/#trial-form" class="bh-btn-primary" style="width:100%;">
+              <span>Start the 7-day free trial</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
             </a>
-            <div class="bh-plan-trust">No credit card required</div>
+            <div class="bh-plan-trust">Instant ₹1 auth refunded same day · No lock-in · 1-click cancel</div>
           </div>
         </div>
+      </div>
+
+      <div class="bh-pricing-compat">
+        Data on AWS. Never sold. Chrome and Edge supported.
       </div>
     </div>
   </section>
