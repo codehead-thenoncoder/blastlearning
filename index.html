@@ -256,7 +256,7 @@
   padding: 0 !important;
 }
 
-/* Sign Up Button + 'for 14-day trial' Stack */
+/* Sign Up Button + 'for 7-day trial' Stack */
 .elementor-55 .elementor-element-3b6a7c3 {
   display: flex !important;
   flex-direction: column !important;
@@ -955,7 +955,7 @@
       <div class="elementor-element elementor-element-97a2151 e-con-full e-flex e-con e-child" data-id="97a2151">
         <div class="elementor-element elementor-element-3b6a7c3 e-con-full e-flex e-con e-child" data-id="3b6a7c3">
           <div class="elementor-element elementor-element-2270f5f elementor-widget elementor-widget-button" data-id="2270f5f">
-            <a class="elementor-button elementor-button-link elementor-size-sm" href="https://blastlearning.in/math-genius-maker/#Startyourtrial">
+            <a class="elementor-button elementor-button-link elementor-size-sm" href="https://blastlearning.in/courses-personalized-ai-tutor/#trial-form">
               <span class="elementor-button-content-wrapper">
                 <span class="elementor-button-icon">
                   <svg aria-hidden="true" class="e-font-icon-svg e-fas-arrow-alt-circle-right" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M256 8c137 0 248 111 248 248S393 504 256 504 8 393 8 256 119 8 256 8zM140 300h116v70.9c0 10.7 13 16.1 20.5 8.5l114.3-114.9c4.7-4.7 4.7-12.2 0-16.9l-114.3-115c-7.6-7.6-20.5-2.2-20.5 8.5V212H140c-6.6 0-12 5.4-12 12v64c0 6.6 5.4 12 12 12z"></path></svg>
@@ -964,7 +964,7 @@
               </span>
             </a>
           </div>
-          <p class="e-aaa0a9c-cdf690f e-paragraph-base">for 14-day trial</p>
+          <p class="e-aaa0a9c-cdf690f e-paragraph-base">for 7-day trial</p>
         </div>
         <div class="elementor-element elementor-element-d97f3af elementor-widget elementor-widget-button" data-id="d97f3af">
           <a class="elementor-button elementor-button-link elementor-size-sm" href="https://www.blastlearning.net/user/login" target="_blank" rel="noopener">
@@ -1695,43 +1695,120 @@
 }
 
 #blast-homepage .bh-science-card {
-  padding: 28px;
+  padding: 36px 32px;
   display: flex;
   flex-direction: column;
   height: 100%;
   text-align: left;
 }
 
-#blast-homepage .bh-science-media {
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  border-radius: 14px;
-  overflow: hidden;
-  background: #F4F7FA;
-  border: 1px solid var(--bh-border-light);
-  margin-bottom: 22px;
+#blast-homepage .bh-science-icon-wrap {
+  width: 72px;
+  height: 72px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(237, 30, 121, 0.08) 0%, rgba(0, 140, 211, 0.09) 100%);
+  border: 1px solid rgba(168, 0, 90, 0.18);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
   flex-shrink: 0;
+  box-shadow: 0 6px 18px -6px rgba(0, 140, 211, 0.18);
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease, border-color 0.35s ease;
 }
 
-#blast-homepage .bh-science-media img {
-  width: 100%;
-  height: 100%;
+#blast-homepage .bh-science-card:hover .bh-science-icon-wrap {
+  transform: translateY(-2px) scale(1.04);
+  border-color: rgba(237, 30, 121, 0.42);
+  box-shadow: 0 12px 28px -8px rgba(168, 0, 90, 0.25), 0 4px 12px -4px rgba(0, 140, 211, 0.2);
+}
+
+#blast-homepage .bh-science-icon-wrap svg {
+  width: 40px;
+  height: 40px;
   display: block;
-  object-fit: cover;
-  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  overflow: visible;
 }
 
-#blast-homepage .bh-science-card:hover .bh-science-media:not(.bh-science-media--chart) img {
-  transform: scale(1.03);
+@keyframes bh-sci-spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
 }
 
-#blast-homepage .bh-science-media--chart {
-  background: #FFFFFF;
-  padding: 10px;
+@keyframes bh-sci-pulse {
+  0%, 100% { transform: scale(1); opacity: 0.85; }
+  50% { transform: scale(1.28); opacity: 1; }
 }
 
-#blast-homepage .bh-science-media--chart img {
-  object-fit: contain;
+@keyframes bh-sci-ring-breathe {
+  0%, 100% { transform: scale(0.88); opacity: 0.55; }
+  50% { transform: scale(1.12); opacity: 1; }
+}
+
+@keyframes bh-sci-scan {
+  0%, 100% { transform: translateX(-2px); }
+  50% { transform: translateX(2px); }
+}
+
+@keyframes bh-sci-dash-flow {
+  0% { stroke-dashoffset: 28; }
+  100% { stroke-dashoffset: 0; }
+}
+
+@keyframes bh-sci-trace {
+  0% { stroke-dashoffset: 56; }
+  100% { stroke-dashoffset: 0; }
+}
+
+#blast-homepage .bh-sci-orbit {
+  transform-origin: 20px 20px;
+  animation: bh-sci-spin 7.5s linear infinite;
+}
+
+#blast-homepage .bh-sci-core-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: bh-sci-pulse 2.2s ease-in-out infinite;
+}
+
+#blast-homepage .bh-sci-iris-ring {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: bh-sci-ring-breathe 2.8s ease-in-out infinite;
+}
+
+#blast-homepage .bh-sci-lens-scan {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: bh-sci-scan 3.4s ease-in-out infinite;
+}
+
+#blast-homepage .bh-sci-curve-active {
+  stroke-dasharray: 28 28;
+  animation: bh-sci-trace 2.4s linear infinite;
+}
+
+#blast-homepage .bh-sci-peak-1 { transform-box: fill-box; transform-origin: center; animation: bh-sci-pulse 2.4s ease-in-out infinite 0.15s; }
+#blast-homepage .bh-sci-peak-2 { transform-box: fill-box; transform-origin: center; animation: bh-sci-pulse 2.4s ease-in-out infinite 0.75s; }
+#blast-homepage .bh-sci-peak-3 { transform-box: fill-box; transform-origin: center; animation: bh-sci-pulse 2.4s ease-in-out infinite 1.35s; }
+
+#blast-homepage .bh-sci-flow-link {
+  stroke-dasharray: 4 3;
+  animation: bh-sci-dash-flow 1.8s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #blast-homepage .bh-sci-orbit,
+  #blast-homepage .bh-sci-core-pulse,
+  #blast-homepage .bh-sci-iris-ring,
+  #blast-homepage .bh-sci-lens-scan,
+  #blast-homepage .bh-sci-curve-active,
+  #blast-homepage .bh-sci-peak-1,
+  #blast-homepage .bh-sci-peak-2,
+  #blast-homepage .bh-sci-peak-3,
+  #blast-homepage .bh-sci-flow-link {
+    animation: none;
+  }
 }
 
 #blast-homepage .bh-science-card-title {
@@ -1939,13 +2016,6 @@
   color: var(--bh-berry);
 }
 
-#blast-homepage .bh-pricing-compat {
-  text-align: center;
-  margin-top: 24px;
-  font-size: 0.85rem;
-  color: var(--bh-muted);
-  font-weight: 500;
-}
 
 #blast-homepage .bh-plan-header {
   border-bottom: 1.5px solid var(--bh-border-light);
@@ -2383,7 +2453,7 @@
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
             </a>
             <a href="#bh-pricing" class="bh-btn-secondary">
-              <span>Start 14-day Free Trial</span>
+              <span>Start 7-day Free Trial</span>
             </a>
           </div>
           <div class="bh-hero-trust">
@@ -2592,8 +2662,17 @@
 
       <div class="bh-science-grid">
         <div class="bh-card bh-science-card">
-          <div class="bh-science-media">
-            <img src="assets/science_spaced_repetition.jpg" alt="Spaced Repetition and Active Retrieval Neural Cycle Diagram" loading="lazy">
+          <div class="bh-science-icon-wrap" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none">
+              <g class="bh-sci-orbit">
+                <path d="M20 6.5A13.5 13.5 0 0 1 32.5 15" stroke="#008CD3" stroke-width="2.4" stroke-linecap="round"/>
+                <polyline points="29 15.5 33 15.8 33.8 11.8" stroke="#008CD3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M20 33.5A13.5 13.5 0 0 1 7.5 25" stroke="#ED1E79" stroke-width="2.4" stroke-linecap="round"/>
+                <polyline points="11 24.5 7 24.2 6.2 28.2" stroke="#ED1E79" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </g>
+              <circle cx="20" cy="20" r="6.5" stroke="#008CD3" stroke-width="1.6" stroke-dasharray="2.5 2.5" opacity="0.65"/>
+              <circle class="bh-sci-core-pulse" cx="20" cy="20" r="3.4" fill="#ED1E79"/>
+            </svg>
           </div>
           <h3 class="bh-science-card-title">Spaced Repetition &amp; Retrieval</h3>
           <p class="bh-science-card-desc">
@@ -2602,8 +2681,15 @@
         </div>
 
         <div class="bh-card bh-science-card">
-          <div class="bh-science-media">
-            <img src="assets/science_metacognition.jpg" alt="Metacognition Self-Calibration and Optical Focus Illustration" loading="lazy">
+          <div class="bh-science-icon-wrap" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none">
+              <path d="M4.5 20C8.8 12.2 14 9 20 9C26 9 31.2 12.2 35.5 20C31.2 27.8 26 31 20 31C14 31 8.8 27.8 4.5 20Z" stroke="#008CD3" stroke-width="2.2" stroke-linejoin="round"/>
+              <circle class="bh-sci-iris-ring" cx="20" cy="20" r="7.2" stroke="#ED1E79" stroke-width="1.8" stroke-dasharray="3 2"/>
+              <g class="bh-sci-lens-scan">
+                <circle cx="20" cy="20" r="4.2" fill="#0F172A"/>
+                <circle cx="21.2" cy="18.8" r="1.4" fill="#00DFD8"/>
+              </g>
+            </svg>
           </div>
           <h3 class="bh-science-card-title">Metacognition</h3>
           <p class="bh-science-card-desc">
@@ -2612,8 +2698,16 @@
         </div>
 
         <div class="bh-card bh-science-card">
-          <div class="bh-science-media bh-science-media--chart">
-            <img src="https://blastlearning.in/wp-content/uploads/2026/08/graph.png" alt="Ebbinghaus Forgetting Curve vs. Blast Learning Spaced Retrieval Cycles" loading="lazy">
+          <div class="bh-science-icon-wrap" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none">
+              <path d="M7 8V32H34" stroke="#64748B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M7 11.5C13 24.5 22 28.5 33 29.5" stroke="#ED1E79" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="2.5 2.5" opacity="0.5"/>
+              <path d="M7 11.5Q11 21 15 13L15 11Q19.5 18 24 12L24 10.5Q28.5 15.5 33 11" stroke="#008CD3" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" opacity="0.28"/>
+              <path class="bh-sci-curve-active" d="M7 11.5Q11 21 15 13L15 11Q19.5 18 24 12L24 10.5Q28.5 15.5 33 11" stroke="#008CD3" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle class="bh-sci-peak-1" cx="15" cy="11" r="2.2" fill="#ED1E79"/>
+              <circle class="bh-sci-peak-2" cx="24" cy="10.5" r="2.2" fill="#ED1E79"/>
+              <circle class="bh-sci-peak-3" cx="33" cy="11" r="2.4" fill="#008CD3"/>
+            </svg>
           </div>
           <h3 class="bh-science-card-title">The Forgetting Curve</h3>
           <p class="bh-science-card-desc">
@@ -2622,8 +2716,19 @@
         </div>
 
         <div class="bh-card bh-science-card">
-          <div class="bh-science-media">
-            <img src="assets/gap_assessment_engine.jpg" alt="GAP Assessment Prerequisite Node Mapping and Targeted Rebuild Engine" loading="lazy">
+          <div class="bh-science-icon-wrap" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none">
+              <line x1="29.5" y1="30" x2="25" y2="21" stroke="#008CD3" stroke-width="1.8" opacity="0.45"/>
+              <line x1="25" y1="20" x2="20.5" y2="10.5" stroke="#008CD3" stroke-width="1.8" opacity="0.45"/>
+              <line class="bh-sci-flow-link" x1="10.5" y1="30" x2="15" y2="20.5" stroke="#ED1E79" stroke-width="2.2" stroke-linecap="round"/>
+              <line class="bh-sci-flow-link" x1="15" y1="20" x2="19.5" y2="10.5" stroke="#008CD3" stroke-width="2.2" stroke-linecap="round"/>
+              <circle class="bh-sci-core-pulse" cx="10" cy="30.5" r="5" fill="#ED1E79" opacity="0.22"/>
+              <circle cx="10" cy="30.5" r="3" fill="#ED1E79"/>
+              <circle cx="30" cy="30.5" r="2.8" fill="#FFFFFF" stroke="#008CD3" stroke-width="2"/>
+              <circle cx="15" cy="20" r="2.8" fill="#FFFFFF" stroke="#008CD3" stroke-width="2"/>
+              <circle cx="25" cy="20" r="2.8" fill="#FFFFFF" stroke="#008CD3" stroke-width="2"/>
+              <circle cx="20" cy="9.5" r="3.4" fill="#008CD3"/>
+            </svg>
           </div>
           <h3 class="bh-science-card-title">Prerequisite Dependency Mapping</h3>
           <p class="bh-science-card-desc">
@@ -2850,10 +2955,6 @@
           </div>
         </div>
       </div>
-
-      <div class="bh-pricing-compat">
-        Data on AWS. Never sold. Chrome and Edge supported.
-      </div>
     </div>
   </section>
 
@@ -2880,11 +2981,11 @@
 
         <div class="bh-faq-item">
           <button type="button" class="bh-faq-header" aria-expanded="false">
-            <span class="bh-faq-question">How is the 14-day free trial structured?</span>
+            <span class="bh-faq-question">How is the 7-day free trial structured?</span>
             <span class="bh-faq-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span>
           </button>
           <div class="bh-faq-content">
-            <p>Every course includes a full 14-day trial with core features enabled, and no credit card is required to begin.</p>
+            <p>Every course includes a full 7-day trial with full access—cancel inside the 7 days and pay nothing.</p>
           </div>
         </div>
 
@@ -2919,11 +3020,11 @@
         <p class="bh-closing-subhead">
           Learn smarter, build confidence, and improve every day.
         </p>
-        <a href="https://blastlearning.in/math-genius-maker/#Startyourtrial" class="bh-btn-primary">
+        <a href="https://blastlearning.in/courses-personalized-ai-tutor/#trial-form" class="bh-btn-primary">
           <span>Sign Up Now</span>
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
         </a>
-        <div class="bh-closing-microcopy">for 14-day trial</div>
+        <div class="bh-closing-microcopy">for 7-day trial</div>
       </div>
     </div>
   </section>
