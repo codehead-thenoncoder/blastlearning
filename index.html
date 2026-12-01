@@ -1076,29 +1076,7 @@
   }
 }
 
-/* TYPOGRAPHY & EYEBROWS */
-#blast-homepage .bh-eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 0.75rem;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
-  color: var(--bh-berry);
-  background: var(--bh-berry-light);
-  padding: 6px 16px;
-  border-radius: 999px;
-  border: 1px solid var(--bh-berry-border);
-  margin-bottom: 16px;
-}
-
-#blast-homepage .bh-eyebrow-dark {
-  color: #F8B4D9;
-  background: rgba(237, 30, 121, 0.22);
-  border-color: rgba(248, 180, 217, 0.35);
-}
-
+/* TYPOGRAPHY & SECTION HEADERS */
 #blast-homepage .bh-section-title {
   font-size: 2.35rem;
   font-weight: 800;
@@ -1654,7 +1632,7 @@
 #blast-homepage .bh-tag-bar {
   width: 24px;
   height: 3px;
-  border-radius: 999px;
+  border-radius: 2px;
   background: linear-gradient(90deg, var(--bh-magenta), var(--bh-cerulean));
   display: inline-block;
 }
@@ -1681,11 +1659,14 @@
 #blast-homepage .bh-principle-img-inner {
   border-radius: 18px;
   overflow: hidden;
+  background: #F4F7FA;
 }
 
 #blast-homepage .bh-principle-img-inner img {
   width: 100%;
-  height: 360px;
+  aspect-ratio: 3 / 2;
+  height: auto;
+  display: block;
   object-fit: cover;
   transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
 }
@@ -1702,43 +1683,11 @@
   background: var(--bh-canvas);
 }
 
-#blast-homepage .bh-science-pills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  justify-content: center;
-  margin: 32px 0 48px 0;
-}
-
-#blast-homepage .bh-science-pill {
-  background: #FFFFFF;
-  border: 1px solid var(--bh-border);
-  color: var(--bh-slate);
-  padding: 8px 18px;
-  border-radius: 999px;
-  font-size: 0.875rem;
-  font-weight: 700;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
-  transition: all 0.25s ease;
-}
-
-#blast-homepage .bh-science-pill svg {
-  color: var(--bh-cerulean);
-}
-
-#blast-homepage .bh-science-pill:hover {
-  border-color: var(--bh-berry);
-  color: var(--bh-berry);
-  transform: translateY(-2px);
-}
-
 #blast-homepage .bh-science-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 32px;
+  margin-top: 48px;
 }
 
 @media (max-width: 900px) {
@@ -1837,11 +1786,7 @@
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  padding: 6px 12px;
-  border-radius: 999px;
-  background: var(--bh-cerulean-light);
   color: var(--bh-cerulean-deep);
-  border: 1px solid rgba(0, 140, 211, 0.22);
 }
 
 #blast-homepage .bh-feature-title {
@@ -1938,15 +1883,11 @@
 }
 
 #blast-homepage .bh-author-tag {
-  font-size: 0.7rem;
+  font-size: 0.72rem;
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  background: var(--bh-berry-light);
   color: var(--bh-berry);
-  padding: 4px 10px;
-  border-radius: 999px;
-  border: 1px solid var(--bh-berry-border);
   white-space: nowrap;
 }
 
@@ -1981,31 +1922,6 @@
   border-bottom: 1.5px solid var(--bh-border-light);
   padding-bottom: 26px;
   margin-bottom: 26px;
-}
-
-#blast-homepage .bh-plan-badge-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-size: 0.72rem;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  padding: 6px 14px;
-  border-radius: 999px;
-  margin-bottom: 16px;
-}
-
-#blast-homepage .bh-badge-independent {
-  background: var(--bh-cerulean-light);
-  color: var(--bh-cerulean-deep);
-  border: 1px solid rgba(0, 140, 211, 0.22);
-}
-
-#blast-homepage .bh-badge-complete {
-  background: linear-gradient(135deg, var(--bh-magenta) 0%, var(--bh-berry) 100%);
-  color: #FFFFFF;
-  box-shadow: 0 4px 14px rgba(168, 0, 90, 0.28);
 }
 
 #blast-homepage .bh-plan-title {
@@ -2424,10 +2340,6 @@
     <div class="bh-container">
       <div class="bh-hero-grid">
         <div class="bh-hero-content">
-          <div class="bh-eyebrow bh-eyebrow-dark">
-            <span class="bh-pulse-dot"></span>
-            <span>MATH GENIUS MAKER</span>
-          </div>
           <h1 class="bh-hero-title">
             Mind the Gap.<br>
             <span class="bh-gradient-text">Find the Gap.</span><br>
@@ -2518,7 +2430,6 @@
   <section id="bh-nep" class="bh-nep-section">
     <div class="bh-container">
       <div class="bh-nep-header">
-        <span class="bh-eyebrow">NEP 2020</span>
         <h2 class="bh-section-title">NEP 2020 Set the Rules.<br>We Were Already Playing by Them</h2>
         <p>
           NEP 2020 changed what schools test for. Most coaching platforms still grade on coverage and memorization, because that&#8217;s the system they were built for. Blast Learning runs on retrieval practice, competency-based progression, and continuous assessment. We built it that way before the policy existed. NEP 2020 just gave the rest of the industry a deadline to catch up.
@@ -2587,7 +2498,7 @@
           </div>
           <div class="bh-card bh-principle-img-wrap">
             <div class="bh-principle-img-inner">
-              <img src="https://blastlearning.in/wp-content/uploads/2026/08/competency-based-learning-BAtKkKB3.png" alt="Competency over content coverage" loading="lazy">
+              <img src="assets/principle_competency.jpg" alt="Competency over content coverage" loading="lazy">
             </div>
           </div>
         </div>
@@ -2602,7 +2513,7 @@
           </div>
           <div class="bh-card bh-principle-img-wrap">
             <div class="bh-principle-img-inner">
-              <img src="https://blastlearning.in/wp-content/uploads/2026/08/critical-thinking-D0Yh_gsb.png" alt="Reasoning over rote memorization" loading="lazy">
+              <img src="assets/principle_critical_thinking.jpg" alt="Reasoning over rote memorization" loading="lazy">
             </div>
           </div>
         </div>
@@ -2617,7 +2528,7 @@
           </div>
           <div class="bh-card bh-principle-img-wrap">
             <div class="bh-principle-img-inner">
-              <img src="https://blastlearning.in/wp-content/uploads/2026/08/curriculum-load-reduction-DUwu_yjo.png" alt="Lower load, deeper understanding" loading="lazy">
+              <img src="assets/principle_curriculum_load.jpg" alt="Lower load, deeper understanding" loading="lazy">
             </div>
           </div>
         </div>
@@ -2632,7 +2543,7 @@
           </div>
           <div class="bh-card bh-principle-img-wrap">
             <div class="bh-principle-img-inner">
-              <img src="https://blastlearning.in/wp-content/uploads/2026/08/holistic-assessment-D2k3VmtV.png" alt="Ongoing and holistic assessments" loading="lazy">
+              <img src="assets/principle_holistic_assessment.jpg" alt="Ongoing and holistic assessments" loading="lazy">
             </div>
           </div>
         </div>
@@ -2644,20 +2555,10 @@
   <section id="bh-science" class="bh-science-section">
     <div class="bh-container">
       <div class="bh-text-center">
-        <span class="bh-eyebrow">THE SCIENCE</span>
         <h2 class="bh-section-title">The science that explains the method.</h2>
         <p class="bh-section-intro">
           Blast Learning combines cognitive science, retrieval practice, spaced repetition, and continuous assessment to create long-lasting learning outcomes.
         </p>
-      </div>
-
-      <div class="bh-science-pills">
-        <span class="bh-science-pill"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Retrieval practice</span>
-        <span class="bh-science-pill"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Spaced repetition</span>
-        <span class="bh-science-pill"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Competency-based learning</span>
-        <span class="bh-science-pill"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Holistic assessment</span>
-        <span class="bh-science-pill"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Progress tracking</span>
-        <span class="bh-science-pill"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Metacognition</span>
       </div>
 
       <div class="bh-science-grid">
@@ -2708,7 +2609,6 @@
   <section id="bh-features" class="bh-features-section">
     <div class="bh-container">
       <div class="bh-text-center">
-        <span class="bh-eyebrow">FEATURES</span>
         <h2 class="bh-section-title">Four Pillars of Daily Mastery</h2>
         <p class="bh-section-intro">
           GAP Assessment, Study Buddy, Study Guide, and Mind Coach turn two disciplines into something a student actually uses every day.
@@ -2791,7 +2691,6 @@
   <section id="bh-testimonials" class="bh-testimonials-section">
     <div class="bh-container">
       <div class="bh-testimonials-header">
-        <span class="bh-eyebrow">OBSERVED EVIDENCE</span>
         <h2 class="bh-section-title">Students and parents describe what changed after shifting from passive review to retrieval-based study.</h2>
       </div>
 
@@ -2869,7 +2768,6 @@
   <section id="bh-pricing" class="bh-pricing-section">
     <div class="bh-container">
       <div class="bh-text-center">
-        <span class="bh-eyebrow">COURSES &amp; PRICING</span>
         <h2 class="bh-section-title">Retention holds because every Blast Learning course runs on science</h2>
         <p class="bh-section-intro">
           GAP Assessment finds the gap, spaced repetition and retrieval practice make sure it never reopens, and Mind Coach keeps focus steady enough to use it under pressure.
@@ -2880,7 +2778,6 @@
         <!-- Plan 1 -->
         <div class="bh-card bh-pricing-card">
           <div class="bh-plan-header">
-            <span class="bh-plan-badge-pill bh-badge-independent">Independent &middot; Self-Paced</span>
             <h3 class="bh-plan-title">Independent</h3>
             <div class="bh-plan-subtitle">Math Genius Maker</div>
             <p class="bh-plan-desc">
@@ -2925,7 +2822,6 @@
         <!-- Plan 2 -->
         <div class="bh-card bh-card-featured bh-pricing-card">
           <div class="bh-plan-header">
-            <span class="bh-plan-badge-pill bh-badge-complete">Most Popular &middot; Complete System</span>
             <h3 class="bh-plan-title">Complete</h3>
             <div class="bh-plan-subtitle">Math Genius Maker + Study Guide + Study Buddy</div>
             <p class="bh-plan-desc">
@@ -2978,7 +2874,6 @@
   <section id="bh-faq" class="bh-faq-section">
     <div class="bh-container">
       <div class="bh-text-center">
-        <span class="bh-eyebrow">FAQ</span>
         <h2 class="bh-section-title">Questions parents ask before getting started</h2>
         <p class="bh-section-intro">
           If your question isn&#8217;t here, the full FAQ page covers every edge case &mdash; billing, syllabus details, and technical requirements.
@@ -3033,7 +2928,6 @@
   <section id="bh-closing-cta" class="bh-closing-section">
     <div class="bh-container">
       <div class="bh-closing-box">
-        <span class="bh-eyebrow bh-eyebrow-dark">YOUR JOURNEY TO SUCCESS STARTS HERE</span>
         <h2 class="bh-closing-title">Find the gap. Build the foundation.</h2>
         <p class="bh-closing-subhead">
           Learn smarter, build confidence, and improve every day.

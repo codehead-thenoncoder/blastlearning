@@ -6,7 +6,7 @@
   1. Hero (`#bh-hero`) — Dark navy anchor with `hero_personalized_tutoring.jpg`
   2. Proof Stats Band (`#bh-stats`) — 4 verified proof metrics on white surface
   3. NEP 2020 (`#bh-nep`) — 4 pillars with flat SVG vector icons (zero cartoon clipart/emojis)
-  4. Four Learning Principles (`#bh-principles`) — Alternating 2-column visual showcase
+  4. Four Learning Principles (`#bh-principles`) — Alternating 2-column visual showcase with custom 3D studio illustrations (`principle_competency.jpg`, `principle_critical_thinking.jpg`, `principle_curriculum_load.jpg`, `principle_holistic_assessment.jpg`)
   5. Science of Learning (`#bh-science`) — Uniform 2×2 image-led cards: Spaced Repetition (`science_spaced_repetition.jpg`), Metacognition (`science_metacognition.jpg`), The Forgetting Curve (`graph.png`), and Prerequisite Dependency Mapping (`gap_assessment_engine.jpg`)
   6. Features (`#bh-features`) — `GAP Assessment`, `Study Guide`, `Study Buddy`, `Mind Coach`
   7. Observed Evidence / Testimonials (`#bh-testimonials`) — 6 real student/parent reviews on light canvas

@@ -7,6 +7,10 @@ All assets referenced in `homepage-elementor.html` and `index.html` are clean, v
 | Asset Name | Section | Path | Details |
 |---|---|---|---|
 | **Hero Study Visual** | Hero Showcase (`#bh-hero`) | `assets/hero_personalized_tutoring.jpg`<br>`wordpress-package/homepage/assets/hero_personalized_tutoring.jpg` | 1200×896 JPEG (156 KB). Referenced locally in `index.html` and embedded cleanly in `homepage-elementor.html`. |
+| **Competency-Based Learning Visual** | Learning Principles (`#bh-principles`) | `assets/principle_competency.jpg`<br>`wordpress-package/homepage/assets/principle_competency.jpg` | 1200×800 / 1080×720 optimized JPEG illustrating competency application across studied chapters. |
+| **Critical Thinking Visual** | Learning Principles (`#bh-principles`) | `assets/principle_critical_thinking.jpg`<br>`wordpress-package/homepage/assets/principle_critical_thinking.jpg` | 1200×800 / 1080×720 optimized JPEG illustrating structured reasoning over rote memorization. |
+| **Curriculum Load Reduction Visual** | Learning Principles (`#bh-principles`) | `assets/principle_curriculum_load.jpg`<br>`wordpress-package/homepage/assets/principle_curriculum_load.jpg` | 1200×800 / 1080×720 optimized JPEG illustrating distilling deep understanding while removing bloat. |
+| **Holistic Assessment Visual** | Learning Principles (`#bh-principles`) | `assets/principle_holistic_assessment.jpg`<br>`wordpress-package/homepage/assets/principle_holistic_assessment.jpg` | 1200×800 / 1080×720 optimized JPEG illustrating continuous weekly measurement of retention and confidence. |
 | **Spaced Repetition & Retrieval Visual** | Science of Learning (`#bh-science`) | `assets/science_spaced_repetition.jpg`<br>`wordpress-package/homepage/assets/science_spaced_repetition.jpg` | 1200×670 optimized JPEG (50 KB) illustrating progressive memory retrieval cycles. |
 | **Metacognition Visual** | Science of Learning (`#bh-science`) | `assets/science_metacognition.jpg`<br>`wordpress-package/homepage/assets/science_metacognition.jpg` | 1200×670 optimized JPEG (51 KB) illustrating self-calibration and optical focus. |
 | **GAP Assessment Engine** | Science of Learning (`#bh-science`) | `assets/gap_assessment_engine.jpg`<br>`wordpress-package/homepage/assets/gap_assessment_engine.jpg` | 1200×670 optimized JPEG (50 KB) illustrating prerequisite dependency tracing. |
@@ -16,10 +20,6 @@ All assets referenced in `homepage-elementor.html` and `index.html` are clean, v
 
 | Asset Name | Section | URL |
 |---|---|---|
-| **Competency Photo** | Principle 01 | `https://blastlearning.in/wp-content/uploads/2026/08/competency-based-learning-BAtKkKB3.png` |
-| **Critical Thinking Photo** | Principle 02 | `https://blastlearning.in/wp-content/uploads/2026/08/critical-thinking-D0Yh_gsb.png` |
-| **Load Reduction Photo** | Principle 03 | `https://blastlearning.in/wp-content/uploads/2026/08/curriculum-load-reduction-DUwu_yjo.png` |
-| **Holistic Assessment Photo** | Principle 04 | `https://blastlearning.in/wp-content/uploads/2026/08/holistic-assessment-D2k3VmtV.png` |
 | **The Forgetting Curve** | Science Graph | `https://blastlearning.in/wp-content/uploads/2026/08/graph.png` |
 
 ## 3. Icons & Typography
