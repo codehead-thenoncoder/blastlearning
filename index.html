@@ -1695,73 +1695,156 @@
 }
 
 #blast-homepage .bh-science-card {
-  padding: 36px 32px;
+  padding: 0;
+  border-radius: 20px;
   display: flex;
   flex-direction: column;
   height: 100%;
   text-align: left;
+  overflow: visible;
 }
 
-#blast-homepage .bh-science-card .bh-flat-icon {
-  width: 56px;
-  height: 56px;
-  border-radius: 15px;
-  margin-bottom: 22px;
+#blast-homepage .bh-science-card::before {
+  border-radius: 20px;
 }
 
-#blast-homepage .bh-science-card .bh-flat-icon svg {
-  width: 26px;
-  height: 26px;
+#blast-homepage .bh-science-card::after {
+  border-radius: 24px;
 }
 
-@keyframes bh-sci-spin {
+#blast-homepage .bh-science-stage {
+  position: relative;
+  width: calc(100% - 3px);
+  margin: 1.5px auto 0 auto;
+  border-radius: 18.5px 18.5px 0 0;
+  overflow: hidden;
+  background: #07152D;
+  flex-shrink: 0;
+}
+
+#blast-homepage .bh-science-stage svg {
+  width: 100%;
+  aspect-ratio: 560 / 235;
+  height: auto;
+  display: block;
+}
+
+#blast-homepage .bh-science-accent-bar {
+  height: 4px;
+  width: 100%;
+  display: block;
+}
+
+#blast-homepage .bh-accent-cerulean {
+  background: linear-gradient(90deg, #008CD3 0%, #00DFD8 100%);
+}
+
+#blast-homepage .bh-accent-magenta {
+  background: linear-gradient(90deg, #ED1E79 0%, #008CD3 100%);
+}
+
+#blast-homepage .bh-accent-cyan {
+  background: linear-gradient(90deg, #00DFD8 0%, #ED1E79 100%);
+}
+
+#blast-homepage .bh-accent-spectrum {
+  background: linear-gradient(90deg, #ED1E79 0%, #7928CA 50%, #00DFD8 100%);
+}
+
+#blast-homepage .bh-science-body {
+  padding: 28px 32px 32px 32px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+@media (max-width: 600px) {
+  #blast-homepage .bh-science-body {
+    padding: 24px 22px 26px 22px;
+  }
+}
+
+@keyframes bh-stg-spin {
   0% { transform: rotate(0deg); }
   100% { transform: rotate(360deg); }
 }
 
-@keyframes bh-sci-beat {
-  0%, 100% { transform: scale(1); opacity: 0.78; }
-  50% { transform: scale(1.18); opacity: 1; }
+@keyframes bh-stg-pulse {
+  0%, 100% { transform: scale(1); opacity: 0.72; }
+  50% { transform: scale(1.16); opacity: 1; }
 }
 
-@keyframes bh-sci-calibrate {
-  0%, 100% { transform: rotate(-28deg); }
-  50% { transform: rotate(16deg); }
-}
-
-@keyframes bh-sci-flow {
-  0% { stroke-dashoffset: 26; }
+@keyframes bh-stg-dash {
+  0% { stroke-dashoffset: 36; }
   100% { stroke-dashoffset: 0; }
 }
 
-#blast-homepage .bh-sci-spin-grp {
-  transform-origin: 12px 12px;
-  animation: bh-sci-spin 9s linear infinite;
+@keyframes bh-stg-curve {
+  0% { stroke-dashoffset: 168; }
+  100% { stroke-dashoffset: 0; }
 }
 
-#blast-homepage .bh-sci-beat {
+@keyframes bh-stg-gauge {
+  0%, 100% { transform: rotate(-22deg); }
+  50% { transform: rotate(20deg); }
+}
+
+@keyframes bh-stg-bar-breathe {
+  0%, 100% { transform: scaleX(0.92); opacity: 0.85; }
+  50% { transform: scaleX(1.06); opacity: 1; }
+}
+
+@keyframes bh-stg-ripple {
+  0% { transform: scale(0.75); opacity: 0.75; }
+  100% { transform: scale(2.1); opacity: 0; }
+}
+
+#blast-homepage .bh-stg-spin-cw {
+  transform-origin: 280px 118px;
+  animation: bh-stg-spin 14s linear infinite;
+}
+
+#blast-homepage .bh-stg-pulse-aura {
   transform-box: fill-box;
   transform-origin: center;
-  animation: bh-sci-beat 2.4s ease-in-out infinite;
+  animation: bh-stg-pulse 2.6s ease-in-out infinite;
 }
 
-#blast-homepage .bh-sci-needle {
-  transform-origin: 12px 14px;
-  animation: bh-sci-calibrate 3.2s ease-in-out infinite;
+#blast-homepage .bh-stg-packet {
+  stroke-dasharray: 7 11;
+  animation: bh-stg-dash 1.8s linear infinite;
 }
 
-#blast-homepage .bh-sci-trend-wave,
-#blast-homepage .bh-sci-net-flow {
-  stroke-dasharray: 12 14;
-  animation: bh-sci-flow 2s linear infinite;
+#blast-homepage .bh-stg-curve-wave {
+  stroke-dasharray: 48 120;
+  animation: bh-stg-curve 3.4s linear infinite;
+}
+
+#blast-homepage .bh-stg-needle {
+  transform-origin: 410px 128px;
+  animation: bh-stg-gauge 3.6s ease-in-out infinite;
+}
+
+#blast-homepage .bh-stg-guess-bar {
+  transform-box: fill-box;
+  transform-origin: left center;
+  animation: bh-stg-bar-breathe 2.4s ease-in-out infinite;
+}
+
+#blast-homepage .bh-stg-ripple {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: bh-stg-ripple 2.4s cubic-bezier(0.16, 1, 0.3, 1) infinite;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  #blast-homepage .bh-sci-spin-grp,
-  #blast-homepage .bh-sci-beat,
-  #blast-homepage .bh-sci-needle,
-  #blast-homepage .bh-sci-trend-wave,
-  #blast-homepage .bh-sci-net-flow {
+  #blast-homepage .bh-stg-spin-cw,
+  #blast-homepage .bh-stg-pulse-aura,
+  #blast-homepage .bh-stg-packet,
+  #blast-homepage .bh-stg-curve-wave,
+  #blast-homepage .bh-stg-needle,
+  #blast-homepage .bh-stg-guess-bar,
+  #blast-homepage .bh-stg-ripple {
     animation: none;
   }
 }
@@ -2616,66 +2699,278 @@
       </div>
 
       <div class="bh-science-grid">
+        <!-- Card 1: Spaced Repetition & Retrieval -->
         <div class="bh-card bh-science-card">
-          <div class="bh-flat-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <g class="bh-sci-spin-grp">
-                <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"></path>
-                <path d="M21 3v5h-5"></path>
-                <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"></path>
-                <path d="M8 16H3v5"></path>
+          <div class="bh-science-stage" aria-hidden="true">
+            <svg viewBox="0 0 560 235" fill="none" font-family="Montserrat, sans-serif">
+              <defs>
+                <radialGradient id="bh-stg-bg-1" cx="50%" cy="50%" r="65%">
+                  <stop offset="0%" stop-color="#0D2654"/>
+                  <stop offset="100%" stop-color="#061229"/>
+                </radialGradient>
+                <linearGradient id="bh-stg-core-1" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#008CD3"/>
+                  <stop offset="100%" stop-color="#00DFD8"/>
+                </linearGradient>
+                <pattern id="bh-stg-grid-1" width="28" height="28" patternUnits="userSpaceOnUse">
+                  <path d="M 28 0 L 0 0 0 28" fill="none" stroke="rgba(148,163,184,0.06)" stroke-width="1"/>
+                </pattern>
+              </defs>
+              <rect width="560" height="235" fill="url(#bh-stg-bg-1)"/>
+              <rect width="560" height="235" fill="url(#bh-stg-grid-1)"/>
+
+              <!-- Radar circles -->
+              <circle cx="280" cy="118" r="56" stroke="rgba(0,140,211,0.22)" stroke-width="1"/>
+              <circle cx="280" cy="118" r="96" stroke="rgba(148,163,184,0.12)" stroke-width="1" stroke-dasharray="3 4"/>
+
+              <!-- Spoke rails -->
+              <line x1="280" y1="118" x2="112" y2="54" stroke="rgba(0,140,211,0.25)" stroke-width="1.5"/>
+              <line x1="280" y1="118" x2="448" y2="54" stroke="rgba(237,30,121,0.28)" stroke-width="1.5"/>
+              <line x1="280" y1="118" x2="112" y2="182" stroke="rgba(0,223,216,0.25)" stroke-width="1.5"/>
+              <line x1="280" y1="118" x2="448" y2="182" stroke="rgba(16,185,129,0.25)" stroke-width="1.5"/>
+
+              <!-- Flowing spaced signals -->
+              <line class="bh-stg-packet" x1="280" y1="118" x2="112" y2="54" stroke="#008CD3" stroke-width="2" stroke-linecap="round"/>
+              <line class="bh-stg-packet" x1="280" y1="118" x2="448" y2="54" stroke="#ED1E79" stroke-width="2" stroke-linecap="round"/>
+              <line class="bh-stg-packet" x1="280" y1="118" x2="112" y2="182" stroke="#00DFD8" stroke-width="2" stroke-linecap="round"/>
+              <line class="bh-stg-packet" x1="280" y1="118" x2="448" y2="182" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+
+              <!-- Satellite spaced intervals -->
+              <g transform="translate(112,54)">
+                <circle r="18" fill="rgba(0,140,211,0.16)" stroke="#008CD3" stroke-width="1.5"/>
+                <text y="3" text-anchor="middle" fill="#E0F2FE" font-size="9.5" font-weight="800">DAY 1</text>
               </g>
-              <circle class="bh-sci-beat" cx="12" cy="12" r="2" fill="currentColor" stroke="none"></circle>
+              <g transform="translate(448,54)">
+                <circle r="18" fill="rgba(237,30,121,0.18)" stroke="#ED1E79" stroke-width="1.5"/>
+                <text y="3" text-anchor="middle" fill="#FCE7F3" font-size="9.5" font-weight="800">DAY 3</text>
+              </g>
+              <g transform="translate(112,182)">
+                <circle r="18" fill="rgba(0,223,216,0.16)" stroke="#00DFD8" stroke-width="1.5"/>
+                <text y="3" text-anchor="middle" fill="#CCFBF1" font-size="9.5" font-weight="800">DAY 7</text>
+              </g>
+              <g transform="translate(448,182)">
+                <circle r="20" fill="rgba(16,185,129,0.18)" stroke="#10B981" stroke-width="1.5"/>
+                <text y="3" text-anchor="middle" fill="#D1FAE5" font-size="8.5" font-weight="800">DAY 21</text>
+              </g>
+
+              <!-- Orbiting outer ring + glowing retrieval hub -->
+              <g class="bh-stg-spin-cw">
+                <circle cx="280" cy="118" r="44" stroke="rgba(0,223,216,0.45)" stroke-width="1.5" stroke-dasharray="18 10"/>
+                <circle cx="280" cy="74" r="4" fill="#ED1E79"/>
+                <circle cx="318" cy="140" r="3.5" fill="#00DFD8"/>
+              </g>
+              <circle class="bh-stg-pulse-aura" cx="280" cy="118" r="35" fill="rgba(0,140,211,0.22)"/>
+              <circle cx="280" cy="118" r="27" fill="url(#bh-stg-core-1)"/>
+              <text x="280" y="115" text-anchor="middle" fill="#FFFFFF" font-size="8.5" font-weight="800" letter-spacing="0.06em">ACTIVE</text>
+              <text x="280" y="126" text-anchor="middle" fill="#FFFFFF" font-size="8.5" font-weight="800" letter-spacing="0.06em">RECALL</text>
             </svg>
+            <span class="bh-science-accent-bar bh-accent-cerulean"></span>
           </div>
-          <h3 class="bh-science-card-title">Spaced Repetition &amp; Retrieval</h3>
-          <p class="bh-science-card-desc">
-            A student who answers from memory instead of rereading a page builds a fact that survives the exam, not just the study session. Blast times each return to the point recall goes effortful, so it holds, week after week, right up to exam day.
-          </p>
+          <div class="bh-science-body">
+            <h3 class="bh-science-card-title">Spaced Repetition &amp; Retrieval</h3>
+            <p class="bh-science-card-desc">
+              A student who answers from memory instead of rereading a page builds a fact that survives the exam, not just the study session. Blast times each return to the point recall goes effortful, so it holds, week after week, right up to exam day.
+            </p>
+          </div>
         </div>
 
+        <!-- Card 2: Metacognition -->
         <div class="bh-card bh-science-card">
-          <div class="bh-flat-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M3.34 19a10 10 0 1 1 17.32 0"></path>
-              <path class="bh-sci-needle" d="M12 14l4-4"></path>
-              <circle cx="12" cy="14" r="1.5" fill="currentColor" stroke="none"></circle>
+          <div class="bh-science-stage" aria-hidden="true">
+            <svg viewBox="0 0 560 235" fill="none" font-family="Montserrat, sans-serif">
+              <defs>
+                <radialGradient id="bh-stg-bg-2" cx="50%" cy="35%" r="70%">
+                  <stop offset="0%" stop-color="#1A1238"/>
+                  <stop offset="100%" stop-color="#070E1F"/>
+                </radialGradient>
+                <linearGradient id="bh-stg-dial-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#ED1E79"/>
+                  <stop offset="55%" stop-color="#008CD3"/>
+                  <stop offset="100%" stop-color="#00DFD8"/>
+                </linearGradient>
+              </defs>
+              <rect width="560" height="235" fill="url(#bh-stg-bg-2)"/>
+
+              <!-- Console Frame -->
+              <rect x="44" y="20" width="472" height="194" rx="12" fill="#0B162C" stroke="rgba(148,163,184,0.22)" stroke-width="1.2"/>
+              <line x1="44" y1="50" x2="516" y2="50" stroke="rgba(148,163,184,0.14)" stroke-width="1"/>
+              <circle cx="64" cy="35" r="4" fill="#FF5F56"/>
+              <circle cx="78" cy="35" r="4" fill="#FFBD2E"/>
+              <circle cx="92" cy="35" r="4" fill="#27C93F"/>
+              <text x="114" y="38.5" fill="#94A3B8" font-size="9.5" font-weight="700" letter-spacing="0.06em">CONFIDENCE VS. ACCURACY CHECK</text>
+
+              <!-- Left Comparison Bars -->
+              <text x="68" y="76" fill="#CBD5E1" font-size="10" font-weight="700">Verified Recall</text>
+              <rect x="68" y="84" width="212" height="10" rx="5" fill="#1E293B"/>
+              <rect x="68" y="84" width="184" height="10" rx="5" fill="#00DFD8"/>
+              <circle cx="292" cy="89" r="6" fill="rgba(16,185,129,0.2)" stroke="#10B981" stroke-width="1.2"/>
+              <path d="M289 89l2 2 4-4" stroke="#10B981" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+              <text x="68" y="122" fill="#CBD5E1" font-size="10" font-weight="700">Concept Mastery</text>
+              <rect x="68" y="130" width="212" height="10" rx="5" fill="#1E293B"/>
+              <rect x="68" y="130" width="160" height="10" rx="5" fill="#008CD3"/>
+              <circle cx="292" cy="135" r="6" fill="rgba(0,140,211,0.2)" stroke="#008CD3" stroke-width="1.2"/>
+              <path d="M289 135l2 2 4-4" stroke="#00DFD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+              <text x="68" y="168" fill="#F9A8D4" font-size="10" font-weight="700">Lucky Guess Flagged</text>
+              <rect x="68" y="176" width="212" height="10" rx="5" fill="#1E293B"/>
+              <rect class="bh-stg-guess-bar" x="68" y="176" width="108" height="10" rx="5" fill="#ED1E79"/>
+              <circle class="bh-stg-pulse-aura" cx="292" cy="181" r="6" fill="rgba(237,30,121,0.25)" stroke="#ED1E79" stroke-width="1.2"/>
+              <circle cx="292" cy="181" r="2.2" fill="#ED1E79"/>
+
+              <!-- Right Calibration Dial -->
+              <rect x="328" y="66" width="164" height="130" rx="10" fill="rgba(15,23,42,0.75)" stroke="rgba(148,163,184,0.14)" stroke-width="1"/>
+              <circle cx="410" cy="128" r="42" stroke="#1E293B" stroke-width="7"/>
+              <path d="M 372 146 A 42 42 0 1 1 448 146" stroke="url(#bh-stg-dial-grad)" stroke-width="7" stroke-linecap="round"/>
+              <g class="bh-stg-needle">
+                <line x1="410" y1="128" x2="410" y2="94" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+              </g>
+              <circle cx="410" cy="128" r="5" fill="#ED1E79" stroke="#FFFFFF" stroke-width="1.5"/>
+              <text x="410" y="182" text-anchor="middle" fill="#E2E8F0" font-size="8.5" font-weight="800" letter-spacing="0.1em">SELF-CALIBRATED</text>
             </svg>
+            <span class="bh-science-accent-bar bh-accent-magenta"></span>
           </div>
-          <h3 class="bh-science-card-title">Metacognition</h3>
-          <p class="bh-science-card-desc">
-            A student who can tell real knowledge from a guess spends revision time where it actually matters, not on material that already holds, because Blast trains that exact judgment into every single session, week after week, right up to exam day.
-          </p>
+          <div class="bh-science-body">
+            <h3 class="bh-science-card-title">Metacognition</h3>
+            <p class="bh-science-card-desc">
+              A student who can tell real knowledge from a guess spends revision time where it actually matters, not on material that already holds, because Blast trains that exact judgment into every single session, week after week, right up to exam day.
+            </p>
+          </div>
         </div>
 
+        <!-- Card 3: The Forgetting Curve -->
         <div class="bh-card bh-science-card">
-          <div class="bh-flat-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M3 3v18h18"></path>
-              <path opacity="0.28" d="M7 10l3.5 5 3-6.5 3 4.5 3.5-5.5"></path>
-              <path class="bh-sci-trend-wave" d="M7 10l3.5 5 3-6.5 3 4.5 3.5-5.5"></path>
+          <div class="bh-science-stage" aria-hidden="true">
+            <svg viewBox="0 0 560 235" fill="none" font-family="Montserrat, sans-serif">
+              <defs>
+                <linearGradient id="bh-stg-bg-3" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#071929"/>
+                  <stop offset="100%" stop-color="#050F1E"/>
+                </linearGradient>
+                <linearGradient id="bh-stg-area-decay" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="rgba(237,30,121,0.22)"/>
+                  <stop offset="100%" stop-color="rgba(237,30,121,0.0)"/>
+                </linearGradient>
+              </defs>
+              <rect width="560" height="235" fill="url(#bh-stg-bg-3)"/>
+
+              <!-- Window Frame -->
+              <rect x="38" y="18" width="484" height="198" rx="12" fill="#081626" stroke="rgba(148,163,184,0.22)" stroke-width="1.2"/>
+              <line x1="38" y1="48" x2="522" y2="48" stroke="rgba(148,163,184,0.14)" stroke-width="1"/>
+              <circle cx="58" cy="33" r="4" fill="#FF5F56"/>
+              <circle cx="72" cy="33" r="4" fill="#FFBD2E"/>
+              <circle cx="86" cy="33" r="4" fill="#27C93F"/>
+              <text x="108" y="36.5" fill="#94A3B8" font-size="9.5" font-weight="700" letter-spacing="0.06em">THE FORGETTING CURVE</text>
+
+              <!-- Legend pills inside canvas -->
+              <line x1="312" y1="33" x2="328" y2="33" stroke="#ED1E79" stroke-width="2" stroke-dasharray="3 2"/>
+              <text x="334" y="36" fill="#F9A8D4" font-size="8.5" font-weight="700">Without Review</text>
+              <line x1="418" y1="33" x2="434" y2="33" stroke="#00DFD8" stroke-width="2.5"/>
+              <text x="440" y="36" fill="#99F6E4" font-size="8.5" font-weight="700">Blast Method</text>
+
+              <!-- Chart Grid -->
+              <line x1="82" y1="74" x2="486" y2="74" stroke="rgba(148,163,184,0.1)" stroke-width="1"/>
+              <line x1="82" y1="126" x2="486" y2="126" stroke="rgba(148,163,184,0.1)" stroke-width="1" stroke-dasharray="3 3"/>
+              <line x1="82" y1="176" x2="486" y2="176" stroke="rgba(148,163,184,0.2)" stroke-width="1"/>
+              <text x="72" y="77" text-anchor="end" fill="#64748B" font-size="8.5" font-weight="700">100%</text>
+              <text x="72" y="129" text-anchor="end" fill="#64748B" font-size="8.5" font-weight="700">50%</text>
+              <text x="72" y="179" text-anchor="end" fill="#64748B" font-size="8.5" font-weight="700">0%</text>
+
+              <text x="90" y="194" text-anchor="middle" fill="#64748B" font-size="8.5" font-weight="700">Day 1</text>
+              <text x="164" y="194" text-anchor="middle" fill="#94A3B8" font-size="8.5" font-weight="700">Day 2</text>
+              <text x="266" y="194" text-anchor="middle" fill="#94A3B8" font-size="8.5" font-weight="700">Day 7</text>
+              <text x="368" y="194" text-anchor="middle" fill="#94A3B8" font-size="8.5" font-weight="700">Day 14</text>
+              <text x="470" y="194" text-anchor="middle" fill="#94A3B8" font-size="8.5" font-weight="700">Day 30</text>
+
+              <!-- Ebbinghaus unreviewed decay curve -->
+              <path d="M90 74 C130 144, 210 162, 470 172 L470 176 L90 176 Z" fill="url(#bh-stg-area-decay)"/>
+              <path d="M90 74 C130 144, 210 162, 470 172" stroke="#ED1E79" stroke-width="2" stroke-dasharray="4 4"/>
+
+              <!-- Blast Spaced Retrieval Sawtooth Trajectory -->
+              <path d="M90 74 Q124 118 164 80 L164 75 Q214 108 266 78 L266 74 Q316 100 368 78 L368 75 Q418 92 470 78" stroke="#008CD3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+              <path class="bh-stg-curve-wave" d="M90 74 Q124 118 164 80 L164 75 Q214 108 266 78 L266 74 Q316 100 368 78 L368 75 Q418 92 470 78" stroke="#00DFD8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+              <!-- Spaced Review Peak Nodes -->
+              <circle class="bh-stg-pulse-aura" cx="164" cy="75" r="5" fill="#00DFD8"/>
+              <circle class="bh-stg-pulse-aura" cx="266" cy="74" r="5" fill="#00DFD8"/>
+              <circle class="bh-stg-pulse-aura" cx="368" cy="75" r="5" fill="#00DFD8"/>
+              <circle class="bh-stg-pulse-aura" cx="470" cy="78" r="5" fill="#ED1E79"/>
+              <text x="164" y="65" text-anchor="middle" fill="#CBD5E1" font-size="8" font-weight="700">Review</text>
+              <text x="266" y="64" text-anchor="middle" fill="#CBD5E1" font-size="8" font-weight="700">Review</text>
+              <text x="368" y="65" text-anchor="middle" fill="#CBD5E1" font-size="8" font-weight="700">Review</text>
+              <text x="470" y="67" text-anchor="middle" fill="#F9A8D4" font-size="8" font-weight="800">Held</text>
             </svg>
+            <span class="bh-science-accent-bar bh-accent-cyan"></span>
           </div>
-          <h3 class="bh-science-card-title">The Forgetting Curve</h3>
-          <p class="bh-science-card-desc">
-            Without timely recall, newly studied material decays along Ebbinghaus's curve. Blast interrupts that drop right before retention slips, using spaced retrieval cycles that strengthen memory traces across every interval leading up to exam day.
-          </p>
+          <div class="bh-science-body">
+            <h3 class="bh-science-card-title">The Forgetting Curve</h3>
+            <p class="bh-science-card-desc">
+              Without timely recall, newly studied material decays along Ebbinghaus's curve. Blast interrupts that drop right before retention slips, using spaced retrieval cycles that strengthen memory traces across every interval leading up to exam day.
+            </p>
+          </div>
         </div>
 
+        <!-- Card 4: Prerequisite Dependency Mapping -->
         <div class="bh-card bh-science-card">
-          <div class="bh-flat-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="9.5" y="3" width="5" height="5" rx="1"></rect>
-              <rect x="15.5" y="16" width="5" height="5" rx="1"></rect>
-              <rect class="bh-sci-beat" x="3.5" y="16" width="5" height="5" rx="1"></rect>
-              <path opacity="0.28" d="M6 16v-3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v3 M12 12V8"></path>
-              <path class="bh-sci-net-flow" d="M6 16v-3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v3 M12 12V8"></path>
+          <div class="bh-science-stage" aria-hidden="true">
+            <svg viewBox="0 0 560 235" fill="none" font-family="Montserrat, sans-serif">
+              <defs>
+                <radialGradient id="bh-stg-bg-4" cx="50%" cy="60%" r="70%">
+                  <stop offset="0%" stop-color="#14183D"/>
+                  <stop offset="100%" stop-color="#070E20"/>
+                </radialGradient>
+                <pattern id="bh-stg-grid-4" width="28" height="28" patternUnits="userSpaceOnUse">
+                  <circle cx="1" cy="1" r="1" fill="rgba(148,163,184,0.14)"/>
+                </pattern>
+              </defs>
+              <rect width="560" height="235" fill="url(#bh-stg-bg-4)"/>
+              <rect width="560" height="235" fill="url(#bh-stg-grid-4)"/>
+
+              <!-- Tier Annotations -->
+              <text x="36" y="54" fill="#64748B" font-size="8" font-weight="800" letter-spacing="0.08em">TARGET CHAPTER</text>
+              <text x="36" y="122" fill="#64748B" font-size="8" font-weight="800" letter-spacing="0.08em">PREREQUISITES</text>
+              <text x="36" y="188" fill="#64748B" font-size="8" font-weight="800" letter-spacing="0.08em">FOUNDATION</text>
+
+              <!-- Passive/Mastered Branches -->
+              <path d="M446 184 L388 118 L302 52" stroke="rgba(0,140,211,0.32)" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M312 184 L388 118" stroke="rgba(0,140,211,0.28)" stroke-width="1.6" stroke-linecap="round"/>
+              <path d="M312 184 L218 118" stroke="rgba(0,140,211,0.28)" stroke-width="1.6" stroke-linecap="round"/>
+
+              <!-- Active Prerequisite Gap Trace Path -->
+              <path d="M168 184 L218 118 L302 52" stroke="rgba(237,30,121,0.32)" stroke-width="2.5" stroke-linecap="round"/>
+              <path class="bh-stg-packet" d="M168 184 L218 118 L302 52" stroke="#00DFD8" stroke-width="2.5" stroke-linecap="round"/>
+
+              <!-- Top Target Mastery Node -->
+              <rect x="234" y="32" width="136" height="36" rx="18" fill="#0B2246" stroke="#00DFD8" stroke-width="1.8"/>
+              <text x="302" y="53.5" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">Chapter Unlocked</text>
+
+              <!-- Mid Prerequisite Layer Nodes -->
+              <rect x="160" y="102" width="116" height="32" rx="10" fill="#132347" stroke="#008CD3" stroke-width="1.5"/>
+              <text x="218" y="121.5" text-anchor="middle" fill="#BAE6FD" font-size="9.5" font-weight="700">Rebuilt Link</text>
+
+              <rect x="336" y="102" width="104" height="32" rx="10" fill="#0E1C36" stroke="rgba(148,163,184,0.35)" stroke-width="1.2"/>
+              <text x="388" y="121.5" text-anchor="middle" fill="#94A3B8" font-size="9.5" font-weight="700">Verified Path</text>
+
+              <!-- Foundation Layer: Root Gap Node with Pulse Radar -->
+              <circle class="bh-stg-ripple" cx="168" cy="184" r="18" stroke="#ED1E79" stroke-width="1.8"/>
+              <rect x="118" y="168" width="100" height="32" rx="10" fill="#4A092B" stroke="#ED1E79" stroke-width="1.8"/>
+              <circle cx="132" cy="184" r="4" fill="#ED1E79"/>
+              <text x="174" y="187.5" text-anchor="middle" fill="#FCE7F3" font-size="9.5" font-weight="800">Root Gap</text>
+
+              <rect x="266" y="168" width="92" height="32" rx="10" fill="#0C2438" stroke="#10B981" stroke-width="1.3"/>
+              <text x="312" y="187.5" text-anchor="middle" fill="#A7F3D0" font-size="9" font-weight="700">Mastered</text>
+
+              <rect x="400" y="168" width="92" height="32" rx="10" fill="#0C2438" stroke="#10B981" stroke-width="1.3"/>
+              <text x="446" y="187.5" text-anchor="middle" fill="#A7F3D0" font-size="9" font-weight="700">Mastered</text>
             </svg>
+            <span class="bh-science-accent-bar bh-accent-spectrum"></span>
           </div>
-          <h3 class="bh-science-card-title">Prerequisite Dependency Mapping</h3>
-          <p class="bh-science-card-desc">
-            When a student gets stuck on a topic, the root gap often sits one or two chapters back. Blast's GAP Assessment traces prerequisite dependencies, locates weak foundational nodes, and rebuilds them before advancing further.
-          </p>
+          <div class="bh-science-body">
+            <h3 class="bh-science-card-title">Prerequisite Dependency Mapping</h3>
+            <p class="bh-science-card-desc">
+              When a student gets stuck on a topic, the root gap often sits one or two chapters back. Blast's GAP Assessment traces prerequisite dependencies, locates weak foundational nodes, and rebuilds them before advancing further.
+            </p>
+          </div>
         </div>
       </div>
     </div>

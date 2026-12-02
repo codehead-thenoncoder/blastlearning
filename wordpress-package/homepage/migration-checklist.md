@@ -7,7 +7,7 @@
   2. Proof Stats Band (`#bh-stats`) — 4 verified proof metrics on white surface
   3. NEP 2020 (`#bh-nep`) — 4 pillars with flat SVG vector icons (zero cartoon clipart/emojis)
   4. Four Learning Principles (`#bh-principles`) — Alternating 2-column visual showcase with custom 3D studio illustrations (`principle_competency.jpg`, `principle_critical_thinking.jpg`, `principle_curriculum_load.jpg`, `principle_holistic_assessment.jpg`)
-  5. Science of Learning (`#bh-science`) — Uniform 2×2 animated icon cards with continuous SVG motion (`Spaced Repetition & Retrieval`, `Metacognition`, `The Forgetting Curve`, `Prerequisite Dependency Mapping`)
+  5. Science of Learning (`#bh-science`) — Uniform 2×2 animated dark-stage cards with live vector motion (`Spaced Repetition & Retrieval`, `Metacognition`, `The Forgetting Curve`, `Prerequisite Dependency Mapping`)
   6. Features (`#bh-features`) — `GAP Assessment`, `Study Guide`, `Study Buddy`, `Mind Coach`
   7. Observed Evidence / Testimonials (`#bh-testimonials`) — 6 real student/parent reviews on light canvas
   8. Pricing (`#bh-pricing`) — Single-plan `All-Access Membership: Complete AI Tutor & Mastery Platform` (₹1,699/month after 7-day free trial) matching `https://blastlearning.in/courses-personalized-ai-tutor/`
