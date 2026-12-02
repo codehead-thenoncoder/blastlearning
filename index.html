@@ -1225,7 +1225,7 @@
 }
 
 /* Children render strictly above ::before */
-#blast-homepage .bh-card > :not(.bh-hero-badge-top):not(.bh-hero-badge-bottom) {
+#blast-homepage .bh-card > * {
   position: relative;
   z-index: 2;
 }
@@ -1405,58 +1405,8 @@
   transform: scale(1.03);
 }
 
-#blast-homepage .bh-hero-badge-top,
-#blast-homepage .bh-hero-badge-bottom {
-  position: absolute;
-  z-index: 5;
-  background: rgba(7, 21, 45, 0.92);
-  backdrop-filter: blur(14px);
-  border-radius: 16px;
-  padding: 12px 16px;
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.5);
-}
-
-#blast-homepage .bh-hero-badge-top {
-  top: 22px;
-  right: -14px;
-  border: 1px solid rgba(248, 180, 217, 0.38);
-  animation: bh-float-slow 4s ease-in-out infinite;
-}
-
-#blast-homepage .bh-hero-badge-bottom {
-  bottom: 22px;
-  left: -14px;
-  border: 1px solid rgba(0, 223, 216, 0.38);
-  animation: bh-float-slow 4.5s ease-in-out infinite reverse;
-}
-
 @media (max-width: 640px) {
-  #blast-homepage .bh-hero-badge-top { right: 12px; }
-  #blast-homepage .bh-hero-badge-bottom { left: 12px; }
   #blast-homepage .bh-hero-visual-frame img { height: 320px; }
-}
-
-@keyframes bh-float-slow {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-7px); }
-}
-
-#blast-homepage .bh-pulse-dot {
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  background: #10B981;
-  box-shadow: 0 0 10px #10B981;
-  animation: bh-pulse 2s infinite;
-}
-
-@keyframes bh-pulse {
-  0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
-  70% { transform: scale(1); box-shadow: 0 0 0 8px rgba(16, 185, 129, 0); }
-  100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
 }
 
 /* ====================================================================
@@ -2514,24 +2464,6 @@
           <div class="bh-card bh-card-dark" style="border-radius:26px;">
             <div class="bh-hero-visual-frame">
               <img src="assets/hero_personalized_tutoring.jpg" alt="Student studying with Blast Learning personalized study system" loading="eager">
-            </div>
-
-            <div class="bh-hero-badge-top">
-              <div class="bh-flat-icon" style="width:40px;height:40px;border-radius:12px;background:rgba(255,255,255,0.08);color:#F8B4D9;border-color:rgba(255,255,255,0.16);">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-              </div>
-              <div>
-                <div style="font-size:0.8125rem;font-weight:700;color:#fff;">Diagnostic Scan</div>
-                <div style="font-size:0.75rem;color:#10B981;font-weight:600;">94% Long-Term Retention</div>
-              </div>
-            </div>
-
-            <div class="bh-hero-badge-bottom">
-              <div class="bh-pulse-dot"></div>
-              <div>
-                <div style="font-size:0.8125rem;font-weight:700;color:#fff;">Metacognition Engine</div>
-                <div style="font-size:0.75rem;color:#00DFD8;font-weight:600;">Optimal Recall Window Active</div>
-              </div>
             </div>
           </div>
         </div>
