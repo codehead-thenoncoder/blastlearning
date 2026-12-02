@@ -8,10 +8,10 @@
   3. NEP 2020 (`#bh-nep`) — 4 pillars with flat SVG vector icons (zero cartoon clipart/emojis)
   4. Four Learning Principles (`#bh-principles`) — Alternating 2-column visual showcase with custom 3D studio illustrations (`principle_competency.jpg`, `principle_critical_thinking.jpg`, `principle_curriculum_load.jpg`, `principle_holistic_assessment.jpg`)
   5. Science of Learning (`#bh-science`) — Uniform 2×2 animated dark-stage cards with live vector motion (`Spaced Repetition & Retrieval`, `Metacognition`, `The Forgetting Curve`, `Prerequisite Dependency Mapping`)
-  6. Features (`#bh-features`) — `GAP Assessment`, `Study Guide`, `Study Buddy`, `Mind Coach`
+  6. Features (`#bh-features`) — `GAP Assessment`, `Study Guide`, `Mind Coach` (`Study Buddy` temporarily hidden)
   7. Observed Evidence / Testimonials (`#bh-testimonials`) — 6 real student/parent reviews on light canvas
   8. Pricing (`#bh-pricing`) — Single-plan `All-Access Membership: Complete AI Tutor & Mastery Platform` (₹1,699/month after 7-day free trial) matching `https://blastlearning.in/courses-personalized-ai-tutor/`
-  9. FAQ Accordion (`#bh-faq`) — 4 clean full-width expanding rows
+  9. FAQ Accordion (`#bh-faq`) — 3 clean full-width expanding rows (`Study Buddy` FAQ temporarily hidden)
   10. Closing CTA (`#bh-closing-cta`) — Dark navy anchor matching live closing callout
   11. Coexists cleanly between WordPress Theme Builder Global Header (ID 55) & Footer (ID 185)
 
